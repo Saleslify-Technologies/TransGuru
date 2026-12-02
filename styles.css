@@ -373,7 +373,7 @@ h2 {
 }
 .route-tabs {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   padding: 6px;
   border: 1px solid var(--line);
   border-radius: 100px;
@@ -817,6 +817,101 @@ details[open] > summary > img {
   font-size: 14px;
   margin-top: 18px;
   color: #dae8df;
+}
+.closing-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+  margin-top: 26px;
+}
+.closing .closing-actions .button {
+  margin-top: 0;
+}
+.button-outline-light {
+  background: transparent;
+  color: var(--paper);
+  border-color: #cde0d880;
+}
+.button-outline-light:hover {
+  background: #ffffff1f;
+  color: #fff;
+  box-shadow: none;
+}
+.button-outline-light > img {
+  filter: brightness(0) invert(1);
+}
+.release-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 18px;
+  margin-top: 6px;
+}
+.data-matrix {
+  grid-column: 1 / -1;
+  margin-top: 24px;
+  padding-top: 40px;
+  border-top: 1px solid var(--line);
+}
+.data-matrix-head h3 {
+  font-size: clamp(22px, 2.2vw, 28px);
+  font-weight: 700;
+  letter-spacing: -0.6px;
+  line-height: 1.3;
+}
+.data-matrix-head p {
+  font-size: 14px;
+  color: var(--muted);
+  margin-top: 10px;
+  max-width: 760px;
+  line-height: 1.8;
+}
+.matrix-table-wrap {
+  max-width: 100%;
+  overflow-x: auto;
+  margin-top: 22px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: #fff;
+}
+.data-matrix table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+  line-height: 1.75;
+}
+.data-matrix caption {
+  text-align: start;
+  padding: 14px 18px;
+  font-size: 12px;
+  font-weight: 650;
+  color: var(--muted);
+  border-bottom: 1px solid var(--line);
+  background: #fbfcf9;
+}
+.data-matrix th,
+.data-matrix td {
+  text-align: start;
+  vertical-align: top;
+  padding: 15px 18px;
+  border-top: 1px solid var(--line);
+}
+.data-matrix thead th {
+  border-top: 0;
+  background: var(--mint);
+  color: var(--teal);
+  font-weight: 650;
+  font-size: 12px;
+}
+.data-matrix tbody th {
+  width: 22%;
+  color: var(--ink);
+  font-weight: 650;
+  background: #fafcf9;
+}
+.data-matrix tbody td {
+  color: #38504e;
+  width: 39%;
 }
 .closing .button {
   margin-top: 26px;
@@ -1517,13 +1612,13 @@ select {
   row-gap: 12px;
 }
 html[lang="en"] .hero h1 {
-  font-weight: 750;
-  letter-spacing: -3.5px;
-  line-height: 1.08;
+  font-weight: 800;
+  letter-spacing: -1.8px;
+  line-height: 1.12;
 }
 html[lang="en"] .hero-description {
-  font-size: 22px;
-  line-height: 1.6;
+  font-size: 19px;
+  line-height: 1.65;
 }
 html[lang="en"] .section-label {
   letter-spacing: 1.7px;
@@ -1531,7 +1626,23 @@ html[lang="en"] .section-label {
 .memory-caption {
   max-width: calc(100% - 40px);
 }
+@media (max-width: 980px) {
+  .marketing-page .desktop-nav {
+    gap: 16px;
+  }
+  .marketing-page .header-inner {
+    gap: 14px;
+  }
+}
 @media (max-width: 760px) {
+  .data-matrix table {
+    min-width: 520px;
+    font-size: 12px;
+  }
+  .data-matrix th,
+  .data-matrix td {
+    padding: 13px 14px;
+  }
   .header-actions > .button {
     display: none;
   }
@@ -1544,7 +1655,7 @@ html[lang="en"] .section-label {
     padding: 8px 11px;
   }
   html[lang="en"] .hero-description {
-    font-size: 19px;
+    font-size: 16px;
   }
   html[lang="en"] .hero-detail br {
     display: none;
@@ -1558,7 +1669,7 @@ html[lang="en"] .section-label {
 }
 @media (max-width: 360px) {
   html[lang="en"] .hero h1 {
-    font-size: 45px;
-    letter-spacing: -2.6px;
+    font-size: 25px;
+    letter-spacing: -0.9px;
   }
 }

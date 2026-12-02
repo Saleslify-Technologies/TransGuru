@@ -5,68 +5,68 @@
         "Move from iPhone.",
         "Continue on Android."
       ],
-      "description": "Open TransGuru on Android and connect the iPhone with a data cable. Follow the guide to back up and convert your data, then restore your chats in WhatsApp.",
+      "description": "Open TransGuru on Android 8.0+ and connect your iPhone with a USB-C to Lightning or USB-C data cable. Back up and convert locally, resume unfinished transfers without reconnecting iPhone, and follow the Picture-in-Picture guide to restore in WhatsApp.",
       "method": "USB data cable",
       "icon": "usb",
       "overview": [
         [
           "Connect both phones",
-          "Connect the cable and trust the Android device on your iPhone."
+          "Plug in a data-capable USB cable and tap Trust on your unlocked iPhone."
         ],
         [
-          "Back up and convert",
-          "Check the backup settings and select the account to move."
+          "Back up & convert locally",
+          "Select WhatsApp or WA Business, convert on-device, and resume later without reconnecting iPhone if needed."
         ],
         [
-          "Restore on the new phone",
-          "Follow the guide to install WhatsApp and restore the backup."
+          "Restore with PiP guide",
+          "Reinstall from Google Play and follow the floating Picture-in-Picture restore guide."
         ]
       ],
       "requirements": [
-        "An Android phone that supports USB OTG",
-        "A cable that supports data transfer",
-        "An unlocked iPhone and enough battery on both phones"
+        "An Android 8.0+ phone that supports USB OTG",
+        "A USB-C to Lightning or USB-C data cable (or OTG adapter)",
+        "An unlocked iPhone and enough battery and storage on both phones"
       ],
-      "caution": "Before you restore, back up any chats that you need to keep on the destination phone. Migration does not merge chats.",
+      "caution": "Reinstalling and restoring replaces chats on the destination Android phone rather than merging. Back up any chats to keep on Android first.",
       "steps": [
         [
           "Connect",
-          "Connect the cable and trust the Android device on your iPhone"
+          "Plug in the USB data cable and tap Trust on your iPhone"
         ],
         [
-          "Check the backup",
+          "Check backup settings",
           "Follow the guide to check encrypted backup and Find My settings"
         ],
         [
-          "Back up",
-          "Back up and read your chat data"
+          "Local backup",
+          "Create a local iPhone backup on Android with OLED battery saver option"
         ],
         [
-          "Prepare to restore",
-          "Select an account, preview the data, and confirm replacement"
+          "Preview & confirm",
+          "Select WhatsApp or WA Business, preview chats, and confirm replacement"
         ],
         [
           "Uninstall",
-          "Follow the guide to uninstall WhatsApp from the destination phone"
+          "Follow the guide to uninstall the target app before restoring"
         ],
         [
-          "Convert",
-          "Create a backup that Android can restore"
+          "Convert & grant folder",
+          "Convert locally and select Android/media via the system folder picker (Android 11+)"
         ],
         [
           "Reinstall",
-          "Reinstall WhatsApp from an official source"
+          "Reinstall WhatsApp or WA Business from Google Play using the PiP guide"
         ],
         [
-          "Restore",
-          "Follow the WhatsApp restore guide and verify your data"
+          "Restore & verify",
+          "Follow the floating PiP restore guide and verify chats, media, and calls"
         ]
       ],
       "checklist": [
         "Android 8.0 or later with USB OTG support",
-        "A data cable that fits both phones",
-        "A separate backup of any chats to keep on the destination phone",
-        "Enough battery and free storage on both phones"
+        "USB-C to Lightning or USB-C data cable (or OTG adapter)",
+        "A separate backup of any chats to keep on the destination Android phone",
+        "Unlocked iPhone, enough battery, and sufficient free storage on both phones"
       ]
     },
     "a2i": {
@@ -74,64 +74,125 @@
         "Move from Android.",
         "Continue on iPhone."
       ],
-      "description": "Create an encrypted backup on Android and enter its key when prompted. TransGuru converts the data and transfers it to the iPhone through a data cable.",
+      "description": "Create an end-to-end encrypted backup on Android and unlock it using offline screenshot OCR scan, paste, or manual entry of your 64-digit key. TransGuru converts locally and transfers to iPhone over a USB data cable.",
       "method": "USB data cable",
       "icon": "usb",
       "overview": [
         [
-          "Prepare the Android backup",
-          "Follow the guide to create a backup and save its encryption key."
+          "Prepare & scan 64-digit key",
+          "Create an encrypted backup on Android and scan your key screenshot offline on-device (or enter manually)."
         ],
         [
-          "Decrypt and convert",
-          "Process the backup on the Android phone and prepare it for iPhone."
+          "Decrypt & convert locally",
+          "Decrypt and prepare the iPhone restore package directly on your Android phone."
         ],
         [
-          "Connect and transfer",
-          "Check the iPhone, transfer the data, then verify your chats."
+          "Connect & transfer via USB",
+          "Verify your iPhone over USB data cable, transfer chats and media, then confirm."
         ]
       ],
       "requirements": [
-        "The source Android phone and destination iPhone",
-        "The correct 64-character encryption key for the current backup",
-        "An Android phone with USB OTG support and a compatible data cable"
+        "Source Android 8.0+ phone with USB OTG and destination iPhone",
+        "Your 64-digit encryption key (offline screenshot OCR scan, paste, or manual entry)",
+        "A compatible USB data cable and enough battery and free storage"
       ],
-      "caution": "This route replaces the WhatsApp data on the iPhone. It cannot merge the backup with existing chats. Save a separate copy of important data first.",
+      "caution": "This route replaces WhatsApp data on the destination iPhone and does not merge with existing chats. Save a separate backup of important iPhone data first.",
       "steps": [
         [
           "Back up on Android",
-          "Create an encrypted backup and select an account"
+          "Create an encrypted WhatsApp or WA Business backup and select your account"
         ],
         [
-          "Enter the key",
-          "Enter and verify the backup encryption key"
+          "Scan or enter 64-digit key",
+          "Scan your saved key screenshot offline with on-device OCR, paste, or type it"
         ],
         [
-          "Decrypt and convert",
-          "Process and prepare the data on Android"
+          "Decrypt & convert",
+          "Decrypt and prepare the iPhone restore package locally on Android"
         ],
         [
-          "Prepare to transfer",
-          "Follow the guide to sign in and check settings on the iPhone"
+          "Prepare iPhone",
+          "Follow the guide to sign in and turn off Find My on the iPhone"
         ],
         [
           "Connect",
-          "Connect both phones with a data cable"
+          "Connect both phones with a compatible USB data cable"
         ],
         [
           "Run final checks",
-          "Check that the iPhone is ready"
+          "Verify iPhone connection, storage, and readiness before writing"
         ],
         [
-          "Transfer",
-          "Keep the phones connected, then verify chats and media"
+          "Transfer & verify",
+          "Keep the USB cable connected, wait for iPhone restart, and check your chats"
         ]
       ],
       "checklist": [
         "Android 8.0 or later with USB OTG support",
-        "The correct 64-character encryption key for the current backup",
-        "A separate copy of important WhatsApp data on the iPhone, with the understanding that restore replaces it",
-        "A data cable, enough battery, and enough free storage"
+        "Your 64-digit encryption key (screenshot for offline OCR scan or manual entry)",
+        "A separate backup of iPhone WhatsApp chats (restore replaces destination data)",
+        "Compatible data cable, enough battery, and sufficient free storage"
+      ]
+    },
+    "a2a": {
+      "title": [
+        "Move from Android.",
+        "Wireless to Android."
+      ],
+      "description": "Install TransGuru on both Android phones and scan a QR code to transfer over local Wi-Fi or a direct hotspot—no cable needed. Encrypted local transfer resumes automatically if disconnected.",
+      "method": "Wireless QR · Local Wi-Fi / hotspot",
+      "icon": "wifi-high",
+      "overview": [
+        [
+          "Pick New & Old phone",
+          "Install TransGuru on both Android phones, select roles, and verify your local backup."
+        ],
+        [
+          "Scan QR to connect",
+          "Show the QR code on the new phone and scan it from the old phone over local hotspot or Wi-Fi."
+        ],
+        [
+          "Transfer with auto-resume",
+          "Send chats and media directly with automatic resume if interrupted, then restore in WhatsApp."
+        ]
+      ],
+      "requirements": [
+        "TransGuru installed on both Android 8.0+ phones",
+        "Camera (QR scan) and Nearby Devices / Location (Android ≤ 12) or same Wi-Fi",
+        "Your backup password or 64-digit key if end-to-end encrypted backup is enabled"
+      ],
+      "caution": "Keep your old phone untouched and save any backup password or 64-digit key. If the connection drops, received data is kept so you can scan again to resume.",
+      "steps": [
+        [
+          "Choose roles & backup",
+          "Select New phone and Old phone on each Android and locate the local backup"
+        ],
+        [
+          "Grant local permissions",
+          "Allow folder access, Camera for QR scanning, and Nearby Devices / Wi-Fi"
+        ],
+        [
+          "Reinstall on new phone",
+          "Uninstall and reinstall WhatsApp or WA Business from Google Play without opening it yet"
+        ],
+        [
+          "Scan QR to connect",
+          "Point the old phone at the new phone's QR code over local hotspot or same Wi-Fi"
+        ],
+        [
+          "Transfer & resume",
+          "Send encrypted chats and media locally; scan again to resume if interrupted"
+        ],
+        [
+          "Restore & verify",
+          "Open WhatsApp on the new phone, enter your key if set, and restore local chats"
+        ]
+      ],
+      "checklist": [
+        "Android 8.0 or later with TransGuru installed on both phones",
+        "Wi-Fi enabled for direct hotspot or same Wi-Fi network (no cable needed)",
+        "Local backup ready on the old phone plus any 64-digit key or password",
+        "Enough battery and free storage on both Android phones"
       ]
     }
   },
@@ -140,7 +201,7 @@
     "collapseSteps": "Hide full guide",
     "stageCount": "{count} guided stages",
     "progress": "{count} of 4 ready",
-    "complete": "4 of 4 ready. You can start after the public release.",
+    "complete": "4 of 4 ready. Download TransGuru on Google Play to start.",
     "openMenu": "Open navigation menu",
     "closeMenu": "Close navigation menu"
   }

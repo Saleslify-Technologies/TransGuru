@@ -241,8 +241,8 @@ html:lang(it) .marketing-page .hero h1,
 html:lang(pt) .marketing-page .hero h1,
 html:lang(ru) .marketing-page .hero h1,
 html:lang(tr) .marketing-page .hero h1 {
-  font-size: clamp(52px, 6vw, 82px);
-  letter-spacing: -2.5px;
+  font-size: clamp(32px, 3.8vw, 52px);
+  letter-spacing: -1.4px;
 }
 
 html:lang(ar) :is(h1, h2, h3, h4, .section-label),
@@ -258,8 +258,8 @@ html:lang(hi) :is(h1, h2, h3, h4) {
 
 html:lang(ar) .marketing-page .hero h1,
 html:lang(hi) .marketing-page .hero h1 {
-  font-size: clamp(50px, 6vw, 78px);
-  line-height: 1.35;
+  font-size: clamp(32px, 3.9vw, 52px);
+  line-height: 1.3;
 }
 
 .route-meta span + span,
@@ -382,15 +382,15 @@ html[dir="rtl"] .legal-back img {
   html:lang(pt) .marketing-page .hero h1,
   html:lang(ru) .marketing-page .hero h1,
   html:lang(tr) .marketing-page .hero h1 {
-    font-size: clamp(40px, 10vw, 54px);
-    letter-spacing: -1.5px;
-    line-height: 1.18;
+    font-size: clamp(25px, 6.2vw, 36px);
+    letter-spacing: -0.9px;
+    line-height: 1.2;
   }
 
   html:lang(ar) .marketing-page .hero h1,
   html:lang(hi) .marketing-page .hero h1 {
-    font-size: clamp(38px, 9.5vw, 52px);
-    line-height: 1.4;
+    font-size: clamp(26px, 6.5vw, 38px);
+    line-height: 1.38;
   }
 
   .marketing-page .privacy-strip .text-link {
@@ -508,7 +508,7 @@ html[dir="rtl"] .legal-back img {
   html:lang(pt) .marketing-page .hero h1,
   html:lang(ru) .marketing-page .hero h1,
   html:lang(tr) .marketing-page .hero h1 {
-    font-size: clamp(36px, 10vw, 54px);
+    font-size: clamp(25px, 6.2vw, 36px);
   }
 }
 

@@ -46,12 +46,12 @@ The existing `OFL.txt` applies to both Plus Jakarta Sans subset files. No additi
 - Style: normal
 - Weight axis: 100-900 (`wght`; default 400)
 - Width: fixed at 100 (`wdth` was instantiated at its normal value)
-- Catalog subset: 44 Arabic code points used by `locales/ar/*.json`, plus the Arabic language label and 24 used punctuation, number, symbol, and spacing code points
-- Catalog Unicode seed: `U+0020,U+0022,U+0028,U+0029,U+002D,U+002E,U+002F,U+0030,U+0031,U+0032,U+0033,U+0034,U+0035,U+0036,U+0037,U+0038,U+0039,U+003A,U+0040,U+007B,U+007C,U+007D,U+00A9,U+00B7,U+060C,U+061B,U+061F,U+0621,U+0622,U+0623,U+0624,U+0625,U+0626,U+0627,U+0628,U+0629,U+062A,U+062B,U+062C,U+062D,U+062E,U+062F,U+0630,U+0631,U+0632,U+0633,U+0634,U+0635,U+0636,U+0637,U+0638,U+0639,U+063A,U+0640,U+0641,U+0642,U+0643,U+0644,U+0645,U+0646,U+0647,U+0648,U+0649,U+064A,U+064B,U+064D,U+064F,U+0650`
+- Catalog subset: 45 Arabic code points used by `locales/ar/*.json`, plus the Arabic language label and 31 used punctuation, number, symbol, and spacing code points supported by Noto Sans Arabic
+- Catalog Unicode seed: `U+0020,U+0022,U+0025,U+0026,U+0028,U+0029,U+002B,U+002C,U+002D,U+002E,U+002F,U+0030,U+0031,U+0032,U+0033,U+0034,U+0035,U+0036,U+0037,U+0038,U+0039,U+003A,U+003D,U+0040,U+005F,U+007B,U+007C,U+007D,U+00A9,U+00B7,U+060C,U+061B,U+061F,U+0621,U+0622,U+0623,U+0624,U+0625,U+0626,U+0627,U+0628,U+0629,U+062A,U+062B,U+062C,U+062D,U+062E,U+062F,U+0630,U+0631,U+0632,U+0633,U+0634,U+0635,U+0636,U+0637,U+0638,U+0639,U+063A,U+0640,U+0641,U+0642,U+0643,U+0644,U+0645,U+0646,U+0647,U+0648,U+0649,U+064A,U+064B,U+064E,U+064F,U+0650,U+0651,U+2014`
 - Format: WOFF2
 - File: `noto-sans-arabic-arabic-wght.woff2`
-- Size: 30,868 bytes
-- SHA-256: `951d9ea34ea772fccd679f4a55d623ce860278a79ed1111dc37c3361de2e0282`
+- Size: 32,212 bytes
+- SHA-256: `475a39bfe608aec9fd86fb711cac94ff9510ed46aefc9de28fa058933d25d545`
 
 The source is Noto Sans Arabic version 2.012 from the official Google Fonts repository at commit `6157dfaa640ca5738b4d1a7070fe389c3036d7fc`:
 
@@ -69,12 +69,12 @@ The source is Noto Sans Arabic version 2.012 from the official Google Fonts repo
 - Style: normal
 - Weight axis: 100-900 (`wght`; default 400)
 - Width: fixed at 100 (`wdth` was instantiated at its normal value)
-- Catalog subset: 59 Devanagari code points used by `locales/hi/*.json`, plus the Hindi language label and 27 used punctuation, number, symbol, and spacing code points
-- Catalog Unicode seed: `U+0020,U+0022,U+0028,U+0029,U+002C,U+002D,U+002E,U+002F,U+0030,U+0031,U+0032,U+0033,U+0034,U+0035,U+0036,U+0037,U+0038,U+0039,U+003A,U+003B,U+003F,U+0040,U+007B,U+007C,U+007D,U+00A9,U+00B7,U+0901,U+0902,U+0903,U+0905,U+0906,U+0907,U+0908,U+0909,U+090F,U+0910,U+0911,U+0913,U+0914,U+0915,U+0916,U+0917,U+0918,U+091A,U+091B,U+091C,U+091D,U+091E,U+091F,U+0920,U+0921,U+0922,U+0923,U+0924,U+0925,U+0926,U+0927,U+0928,U+092A,U+092B,U+092C,U+092D,U+092E,U+092F,U+0930,U+0932,U+0935,U+0936,U+0937,U+0938,U+0939,U+093C,U+093E,U+093F,U+0940,U+0941,U+0942,U+0943,U+0947,U+0948,U+0949,U+094B,U+094C,U+094D,U+0964`
+- Catalog subset: 59 Devanagari code points used by `locales/hi/*.json`, plus the Hindi language label and 33 used punctuation, number, symbol, and spacing code points supported by Noto Sans Devanagari
+- Catalog Unicode seed: `U+0020,U+0022,U+0025,U+0026,U+0028,U+0029,U+002B,U+002C,U+002D,U+002E,U+002F,U+0030,U+0031,U+0032,U+0033,U+0034,U+0035,U+0036,U+0037,U+0038,U+0039,U+003A,U+003B,U+003D,U+003F,U+0040,U+005F,U+007B,U+007C,U+007D,U+00A9,U+00B7,U+0901,U+0902,U+0903,U+0905,U+0906,U+0907,U+0908,U+0909,U+090F,U+0910,U+0911,U+0913,U+0914,U+0915,U+0916,U+0917,U+0918,U+091A,U+091B,U+091C,U+091D,U+091E,U+091F,U+0920,U+0921,U+0922,U+0923,U+0924,U+0925,U+0926,U+0927,U+0928,U+092A,U+092B,U+092C,U+092D,U+092E,U+092F,U+0930,U+0932,U+0935,U+0936,U+0937,U+0938,U+0939,U+093C,U+093E,U+093F,U+0940,U+0941,U+0942,U+0943,U+0947,U+0948,U+0949,U+094B,U+094C,U+094D,U+0964,U+2014`
 - Format: WOFF2
 - File: `noto-sans-devanagari-devanagari-wght.woff2`
-- Size: 38,412 bytes
-- SHA-256: `437e8c12d8f03cc30b957b3c0684670099bedd3e6bff148b2993c088acd2b37e`
+- Size: 39,568 bytes
+- SHA-256: `d2d54e7d4573ab52a44f25da926dafc037354f1aca1fb21227244b972e39faac`
 
 The source is Noto Sans Devanagari version 2.007 from the official Google Fonts repository at commit `6157dfaa640ca5738b4d1a7070fe389c3036d7fc`:
 
@@ -90,16 +90,16 @@ The source is Noto Sans Devanagari version 2.007 from the official Google Fonts 
 
 The four Noto files were produced with FontTools 4.60.1 and Brotli from the official variable TTF files. The main files retain only the `wght` axis. The label files are static 400 instances. FontTools verified the name, variation, character-map, GSUB, and GPOS tables after WOFF2 encoding.
 
-The main files are deliberately catalog-locked, not general-purpose script fonts. Their coverage was generated from every visible string in `locales/ar/*.json` and `locales/hi/*.json` after removing HTML tags, plus `العربية` and `हिन्दी`. Latin letters continue through the CSS fallback stack. Rebuild both main files whenever an Arabic or Hindi catalog adds or changes visible text.
+The main files are deliberately catalog-locked, not general-purpose script fonts. Their coverage was generated from every visible string in `locales/ar/*.json` and `locales/hi/*.json` after removing HTML tags, plus `العربية` and `हिन्दी`. Latin letters and standalone symbols (`→`, `↔`, `≤`) not encoded by the Noto source fonts continue through the CSS fallback stack. Rebuild both main files whenever an Arabic or Hindi catalog adds or changes visible text.
 
 To preserve complex-script shaping while avoiding unused combinations, the rebuild process must:
 
 1. Fix the upstream `wdth` axis at 100 with `fonttools varLib.instancer`, retaining `wght` 100-900.
-2. Collect the catalog's script code points and every used Unicode punctuation, number, symbol, and space. The current exact lists are recorded above.
-3. Strip HTML tags and Latin letters from the catalog strings, then run `hb-shape --trace` against the width-instantiated source. Capture standard output and standard error separately. Collect every `"g"` glyph name from both final output and intermediate trace output.
+2. Collect the catalog's script code points and every used Unicode punctuation, number, symbol, and space supported by the upstream source. The current exact lists are recorded above.
+3. Strip HTML tags, Latin letters, and symbols outside the upstream font's character map from the catalog strings, then run `hb-shape --trace` against the width-instantiated source. Capture standard output and standard error separately. Collect every `"g"` glyph name from both final output and intermediate trace output.
 4. Run FontTools subsetting with the Unicode list, traced glyph list, `--layout-features='*'`, `--no-layout-closure`, `--glyph-names`, `--notdef-glyph`, `--recommended-glyphs`, and `--flavor=woff2`. The traced glyph list is required because Devanagari and Arabic shaping use intermediate glyphs that are not directly encoded.
 5. Decode the WOFF2 result and compare `hb-shape --output-format=json` output against the width-instantiated upstream source for every script-bearing catalog string at `wght=100`, `400`, and `900`. The output must match exactly, including glyph names, clusters, advances, and offsets, and must contain no `.notdef` glyphs.
 
-Current verification covered 365 unique Arabic and 363 unique Hindi script-bearing strings. All six source-versus-subset shaping comparisons passed exactly at weights 100, 400, and 900. The production files cover all 44 Arabic and 59 Devanagari code points currently present in their catalogs, as well as the two native language labels and all recorded punctuation.
+Current verification covered 394 unique Arabic and 388 unique Hindi script-bearing strings. All six source-versus-subset shaping comparisons passed exactly at weights 100, 400, and 900. The production files cover all 45 Arabic and 59 Devanagari code points currently present in their catalogs, as well as the two native language labels and all recorded source-covered punctuation and symbols.
 
-The Arabic font has 147 encoded cmap entries and the Hindi font has 90. These totals are larger than their 68 and 86 catalog seeds because traced shaping glyphs can retain equivalent presentation-form or compatibility mappings. Those additional mappings are part of the verified glyph closure, not extra broad-script coverage.
+The Arabic font has 155 encoded cmap entries and the Hindi font has 96. These totals are larger than their 76 and 92 catalog seeds because traced shaping glyphs can retain equivalent presentation-form or compatibility mappings. Those additional mappings are part of the verified glyph closure, not extra broad-script coverage.

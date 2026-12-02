@@ -2,145 +2,206 @@
   "routes": {
     "i2a": {
       "title": [
-        "iPhone'dan taşıyın.",
-        "Android'de devam edin."
+        "iPhone’dan geçin.",
+        "Android’de devam edin."
       ],
-      "description": "Android'de TransGuru'yu açın ve iPhone'u bir veri kablosuyla bağlayın. Verilerinizi yedeklemek ve dönüştürmek için kılavuzu izleyin, ardından sohbetlerinizi WhatsApp'ta geri yükleyin.",
+      "description": "Android 8.0+ üzerinde TransGuru’yu açın ve iPhone’unuzu USB-C – Lightning veya USB-C veri kablosuyla bağlayın. Yerel olarak yedekleyip dönüştürün, kesilirse iPhone’u yeniden bağlamadan devam edin ve Resim İçinde Resim (PiP) kılavuzuyla WhatsApp’ta geri yükleyin.",
       "method": "USB veri kablosu",
       "icon": "usb",
       "overview": [
         [
           "İki telefonu bağlayın",
-          "Kabloyu bağlayın ve iPhone'unuzda Android cihaza güvenin."
+          "Veri destekli USB kablosunu takın ve kilidi açık iPhone’da Güven’e dokunun."
         ],
         [
-          "Yedekleyin ve dönüştürün",
-          "Yedekleme ayarlarını kontrol edin ve taşınacak hesabı seçin."
+          "Yerel yedekle & dönüştür",
+          "WhatsApp veya WA Business seçin, cihazda dönüştürün ve gerekirse iPhone olmadan devam edin."
         ],
         [
-          "Yeni telefonda geri yükleyin",
-          "WhatsApp'ı yüklemek ve yedeği geri yüklemek için kılavuzu izleyin."
+          "PiP rehberiyle geri yükle",
+          "Google Play’den yeniden yükleyin ve yüzen Resim İçinde Resim rehberini izleyin."
         ]
       ],
       "requirements": [
-        "USB OTG destekli bir Android telefon",
-        "Veri aktarımını destekleyen bir kablo",
-        "Kilidi açık bir iPhone ve iki telefonda yeterli şarj"
+        "USB OTG destekli Android 8.0+ telefon",
+        "USB-C – Lightning veya USB-C veri kablosu (veya OTG adaptörü)",
+        "Kilidi açık iPhone ve her iki telefonda yeterli pil ve depolama"
       ],
-      "caution": "Geri yüklemeden önce hedef telefonda tutmanız gereken sohbetleri yedekleyin. Taşıma işlemi sohbetleri birleştirmez.",
+      "caution": "Yeniden yükleme ve geri yükleme, hedef Android’deki sohbetleri birleştirmek yerine değiştirir. Korunacak sohbetleri önce yedekleyin.",
       "steps": [
         [
-          "Bağlayın",
-          "Kabloyu bağlayın ve iPhone'unuzda Android cihaza güvenin"
+          "Bağla",
+          "USB veri kablosunu takın ve iPhone’da Güven’e dokunun"
         ],
         [
-          "Yedeği kontrol edin",
-          "Şifreli yedekleme ve Bul ayarlarını kontrol etmek için kılavuzu izleyin"
+          "Yedeği kontrol et",
+          "Şifreli yedekleme ve Bul ayarlarını kılavuza göre kontrol edin"
         ],
         [
-          "Yedekleyin",
-          "Sohbet verilerinizi yedekleyin ve okuyun"
+          "Yerel yedekleme",
+          "OLED pil tasarrufu seçeneğiyle Android’de yerel iPhone yedeği alın"
         ],
         [
-          "Geri yüklemeye hazırlanın",
-          "Bir hesap seçin, verileri önizleyin ve değiştirme işlemini onaylayın"
+          "Önizle ve onayla",
+          "WhatsApp veya WA Business seçin, sohbetleri inceleyip değiştirmeyi onaylayın"
         ],
         [
-          "Kaldırın",
-          "WhatsApp'ı hedef telefondan kaldırmak için kılavuzu izleyin"
+          "Kaldır",
+          "Geri yüklemeden önce hedef uygulamayı kılavuza göre kaldırın"
         ],
         [
-          "Dönüştürün",
-          "Android'in geri yükleyebileceği bir yedek oluşturun"
+          "Dönüştür ve klasör seç",
+          "Yerel dönüştürün ve sistem klasör seçici ile Android/media izni verin (Android 11+)"
         ],
         [
-          "Yeniden yükleyin",
-          "WhatsApp'ı resmi bir kaynaktan yeniden yükleyin"
+          "Yeniden yükle",
+          "PiP rehberiyle Google Play’den WhatsApp veya WA Business’ı yeniden yükleyin"
         ],
         [
-          "Geri yükleyin",
-          "WhatsApp geri yükleme kılavuzunu izleyin ve verilerinizi doğrulayın"
+          "Geri yükle ve doğrula",
+          "Yüzen PiP kılavuzunu izleyip sohbetleri, medyayı ve aramaları kontrol edin"
         ]
       ],
       "checklist": [
-        "USB OTG destekli Android 8.0 veya sonraki bir sürüm",
-        "İki telefona da uyan bir veri kablosu",
-        "Hedef telefonda tutulacak sohbetlerin ayrı bir yedeği",
-        "İki telefonda yeterli şarj ve boş depolama alanı"
+        "USB OTG destekli Android 8.0 veya üzeri",
+        "USB-C – Lightning veya USB-C veri kablosu (veya OTG adaptörü)",
+        "Hedef Android telefonda korunacak sohbetlerin ayrı yedeği",
+        "Kilidi açık iPhone, yeterli pil ve her iki telefonda boş depolama alanı"
       ]
     },
     "a2i": {
       "title": [
-        "Android'den taşıyın.",
-        "iPhone'da devam edin."
+        "Android’den geçin.",
+        "iPhone’da devam edin."
       ],
-      "description": "Android'de şifreli bir yedek oluşturun ve istendiğinde anahtarı girin. TransGuru verileri dönüştürür ve bir veri kablosuyla iPhone'a aktarır.",
+      "description": "Android’de uçtan uca şifreli yedek oluşturun ve ekran görüntüsünü çevrimdışı OCR ile tarayarak, yapıştırarak veya 64 haneli anahtarı girerek kilidi açın. TransGuru yerel dönüştürür ve USB veri kablosuyla iPhone’a aktarır.",
       "method": "USB veri kablosu",
       "icon": "usb",
       "overview": [
         [
-          "Android yedeğini hazırlayın",
-          "Yedek oluşturmak ve şifreleme anahtarını kaydetmek için kılavuzu izleyin."
+          "64 haneli anahtarı tara",
+          "Android’de şifreli yedek oluşturun ve anahtar ekran görüntüsünü cihazda çevrimdışı OCR ile tarayın."
         ],
         [
-          "Şifreyi çözün ve dönüştürün",
-          "Yedeği Android telefonda işleyin ve iPhone için hazırlayın."
+          "Yerel şifre çöz ve dönüştür",
+          "iPhone geri yükleme paketini doğrudan Android telefonunuzda çözüp hazırlayın."
         ],
         [
-          "Bağlayın ve aktarın",
-          "iPhone'u kontrol edin, verileri aktarın ve ardından sohbetlerinizi doğrulayın."
+          "USB ile bağla ve aktar",
+          "iPhone’u USB kablosuyla doğrulayın, sohbet ve medyayı aktarıp yeniden başlatma sonrası kontrol edin."
         ]
       ],
       "requirements": [
-        "Kaynak Android telefon ve hedef iPhone",
-        "Geçerli yedeğin doğru 64 karakterli şifreleme anahtarı",
-        "USB OTG destekli bir Android telefon ve uyumlu bir veri kablosu"
+        "USB OTG destekli kaynak Android 8.0+ ve hedef iPhone",
+        "64 haneli şifreleme anahtarınız (çevrimdışı ekran görüntüsü OCR tarama, yapıştırma veya manuel)",
+        "Uyumlu USB veri kablosu, yeterli pil ve boş depolama"
       ],
-      "caution": "Bu yol, iPhone'daki WhatsApp verilerinin yerini alır. Yedek mevcut sohbetlerle birleştirilemez. Önce önemli verilerin ayrı bir kopyasını kaydedin.",
+      "caution": "Bu yön hedef iPhone’daki WhatsApp verilerini değiştirir ve mevcut sohbetlerle birleştirmez. Önce ayrı bir iPhone yedeği alın.",
       "steps": [
         [
-          "Android'de yedekleyin",
-          "Şifreli bir yedek oluşturun ve bir hesap seçin"
+          "Android’de yedekle",
+          "Şifreli WhatsApp veya WA Business yedeği oluşturup hesabı seçin"
         ],
         [
-          "Anahtarı girin",
-          "Yedek şifreleme anahtarını girin ve doğrulayın"
+          "64 haneli anahtarı tara veya gir",
+          "Kayıtlı ekran görüntüsünü cihazda çevrimdışı OCR ile tarayın, yapıştırın veya yazın"
         ],
         [
-          "Şifreyi çözün ve dönüştürün",
-          "Verileri Android'de işleyin ve hazırlayın"
+          "Şifre çöz ve dönüştür",
+          "Android’de yerel olarak şifre çözüp iPhone paketini hazırlayın"
         ],
         [
-          "Aktarıma hazırlanın",
-          "iPhone'da oturum açmak ve ayarları kontrol etmek için kılavuzu izleyin"
+          "iPhone’u hazırla",
+          "Kılavuza göre giriş yapıp iPhone’da Bul’u kapatın"
         ],
         [
-          "Bağlayın",
-          "İki telefonu bir veri kablosuyla bağlayın"
+          "Bağla",
+          "İki telefonu uyumlu bir USB veri kablosuyla bağlayın"
         ],
         [
-          "Son kontrolleri yapın",
-          "iPhone'un hazır olduğunu kontrol edin"
+          "Son kontroller",
+          "Yazmadan önce iPhone bağlantısını, alanı ve hazırlığı doğrulayın"
         ],
         [
-          "Aktarın",
-          "Telefonları bağlı tutun, ardından sohbetleri ve medyayı doğrulayın"
+          "Aktar ve doğrula",
+          "iPhone yeniden başlatılana dek kabloyu takılı tutun ve sohbetleri kontrol edin"
         ]
       ],
       "checklist": [
-        "USB OTG destekli Android 8.0 veya sonraki bir sürüm",
-        "Geçerli yedeğin doğru 64 karakterli şifreleme anahtarı",
-        "Geri yüklemenin mevcut verilerin yerini alacağını bilerek iPhone'daki önemli WhatsApp verilerinin ayrı bir kopyası",
-        "Bir veri kablosu, yeterli şarj ve yeterli boş depolama alanı"
+        "USB OTG destekli Android 8.0 veya üzeri",
+        "64 haneli şifreleme anahtarınız (çevrimdışı OCR tarama için ekran görüntüsü veya manuel)",
+        "iPhone WhatsApp sohbetlerinin ayrı yedeği (geri yükleme verileri değiştirir)",
+        "Uyumlu veri kablosu, yeterli pil ve yeterli boş alan"
+      ]
+    },
+    "a2a": {
+      "title": [
+        "Android’den Android’e.",
+        "QR ile kablosuz aktarım."
+      ],
+      "description": "Her iki Android telefona TransGuru yükleyin ve yerel Wi-Fi veya doğrudan hotspot üzerinden kablosuz aktarmak için QR kodunu tarayın; kablo gerekmez. Şifreli yerel aktarım kesilirse otomatik devam eder.",
+      "method": "Kablosuz QR · Yerel Wi-Fi / hotspot",
+      "icon": "wifi-high",
+      "overview": [
+        [
+          "Yeni ve eski telefonu seçin",
+          "İki Android’e TransGuru kurun, rolleri seçip yerel yedeği doğrulayın."
+        ],
+        [
+          "Bağlanmak için QR tarayın",
+          "Yeni telefonda QR gösterin ve eskiden yerel hotspot veya aynı Wi-Fi ile tarayın."
+        ],
+        [
+          "Otomatik devamla aktarın",
+          "Kesintide otomatik devam özelliğiyle sohbetleri gönderin ve WhatsApp’ta geri yükleyin."
+        ]
+      ],
+      "requirements": [
+        "Her iki Android 8.0+ telefonda kurulu TransGuru",
+        "Kamera (QR tarama) ve Yakındaki Cihazlar / Konum (Android ≤ 12) veya aynı Wi-Fi",
+        "Uçtan uca şifreli yedek açıksa yedek parolanız veya 64 haneli anahtar"
+      ],
+      "caution": "Eski telefonunuzu koruyun ve parola/anahtarı saklayın. Bağlantı kesilirse alınan veriler korunur; tekrar tarayarak kaldığınız yerden devam edebilirsiniz.",
+      "steps": [
+        [
+          "Roller ve yedek seçimi",
+          "Her telefonda Yeni ve Eski telefonu seçip yerel yedeği bulun"
+        ],
+        [
+          "Yerel izinleri verin",
+          "Klasör erişimi, QR için Kamera ve Yakındaki Cihazlar / Wi-Fi izni verin"
+        ],
+        [
+          "Yeni telefona yeniden kurun",
+          "Google Play’den WhatsApp veya WA Business’ı kaldırıp açmadan yeniden yükleyin"
+        ],
+        [
+          "QR tarayın",
+          "Eski telefonla yeninin QR kodunu yerel hotspot veya aynı Wi-Fi üzerinden tarayın"
+        ],
+        [
+          "Aktar ve devam et",
+          "Şifreli sohbet ve medyayı yerel gönderin; kesilirse devam etmek için tekrar tarayın"
+        ],
+        [
+          "Geri yükle ve doğrula",
+          "Yeni telefonda WhatsApp’ı açın, varsa anahtarı girip yerel sohbetleri kontrol edin"
+        ]
+      ],
+      "checklist": [
+        "İki telefonda da TransGuru kurulu Android 8.0 veya üzeri",
+        "Doğrudan hotspot veya aynı Wi-Fi ağı için Wi-Fi açık (kablo gerekmez)",
+        "Eski telefonda yerel yedek ve varsa 64 haneli anahtar veya parola hazır",
+        "Her iki Android telefonda yeterli pil ve boş alan"
       ]
     }
   },
   "ui": {
-    "expandSteps": "{count} aşamanın tamamını görüntüle",
+    "expandSteps": "{count} aşamanın tümünü gör",
     "collapseSteps": "Tam kılavuzu gizle",
-    "stageCount": "{count} kılavuzlu aşama",
+    "stageCount": "{count} rehberli aşama",
     "progress": "4 öğeden {count} tanesi hazır",
-    "complete": "4 öğenin 4'ü hazır. Herkese açık sürümden sonra başlayabilirsiniz.",
+    "complete": "4/4 hazır. Başlamak için TransGuru’yu Google Play’den indirin.",
     "openMenu": "Gezinme menüsünü aç",
     "closeMenu": "Gezinme menüsünü kapat"
   }

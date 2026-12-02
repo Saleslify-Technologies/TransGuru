@@ -3,144 +3,205 @@
     "i2a": {
       "title": [
         "Pindah dari iPhone.",
-        "Lanjutkan di Android."
+        "Lanjut di Android."
       ],
-      "description": "Buka TransGuru di Android dan sambungkan iPhone dengan kabel data. Ikuti panduan untuk mencadangkan dan mengonversi data Anda, lalu memulihkan obrolan Anda di WhatsApp.",
+      "description": "Buka TransGuru di Android 8.0+ dan hubungkan iPhone dengan kabel data USB-C ke Lightning atau USB-C. Cadangkan dan konversi secara lokal, lanjutkan transfer yang terhenti tanpa menyambung ulang iPhone, dan ikuti panduan Gambar-dalam-Gambar (PiP).",
       "method": "Kabel data USB",
       "icon": "usb",
       "overview": [
         [
           "Hubungkan kedua ponsel",
-          "Hubungkan kabel dan percayakan perangkat Android di iPhone Anda."
+          "Colokkan kabel USB data dan ketuk Percayai di iPhone yang terbuka kuncinya."
         ],
         [
-          "Cadangkan dan konversi",
-          "Periksa pengaturan cadangan dan pilih akun yang akan dipindahkan."
+          "Cadangkan & konversi lokal",
+          "Pilih WhatsApp atau WA Business, konversi di perangkat, dan lanjutkan tanpa iPhone bila perlu."
         ],
         [
-          "Pulihkan di ponsel baru",
-          "Ikuti panduan untuk menginstal WhatsApp dan memulihkan cadangan."
+          "Pulihkan dengan panduan PiP",
+          "Instal ulang dari Google Play dan ikuti panduan mengambang Picture-in-Picture."
         ]
       ],
       "requirements": [
-        "Ponsel Android yang mendukung USB OTG",
-        "Kabel yang mendukung transfer data",
-        "iPhone yang tidak terkunci dan baterai yang cukup di kedua ponsel"
+        "Ponsel Android 8.0+ yang mendukung USB OTG",
+        "Kabel data USB-C ke Lightning atau USB-C (atau adaptor OTG)",
+        "iPhone tidak terkunci serta baterai dan ruang penyimpanan cukup di kedua ponsel"
       ],
-      "caution": "Sebelum memulihkan, buat cadangan semua obrolan yang perlu Anda simpan di ponsel tujuan. Migrasi tidak menggabungkan obrolan.",
+      "caution": "Menginstal ulang dan memulihkan menggantikan chat di Android tujuan, bukan menggabungkan. Cadangkan chat penting terlebih dahulu.",
       "steps": [
         [
-          "Menghubungkan",
-          "Hubungkan kabel dan percayakan perangkat Android di iPhone Anda"
+          "Hubungkan",
+          "Colokkan kabel data USB dan ketuk Percayai di iPhone"
         ],
         [
-          "Periksa cadangannya",
-          "Ikuti panduan untuk memeriksa cadangan terenkripsi dan pengaturan Temukan Saya"
+          "Periksa cadangan",
+          "Periksa cadangan terenkripsi dan pengaturan Lacak sesuai panduan"
         ],
         [
-          "Cadangan",
-          "Cadangkan dan baca data obrolan Anda"
+          "Cadangan lokal",
+          "Buat cadangan lokal iPhone di Android dengan opsi hemat baterai OLED"
         ],
         [
-          "Bersiaplah untuk memulihkan",
-          "Pilih akun, pratinjau data, dan konfirmasi penggantian"
+          "Pratinjau & konfirmasi",
+          "Pilih WhatsApp atau WA Business, pratinjau chat, dan konfirmasi penggantian"
         ],
         [
-          "Copot pemasangan",
-          "Ikuti panduan untuk uninstall WhatsApp dari ponsel tujuan"
+          "Hapus instalasi",
+          "Hapus aplikasi tujuan sesuai panduan sebelum memulihkan"
         ],
         [
-          "Mengubah",
-          "Buat cadangan yang dapat dipulihkan oleh Android"
+          "Konversi & beri akses folder",
+          "Konversi lokal dan pilih Android/media lewat pemilih folder sistem (Android 11+)"
         ],
         [
           "Instal ulang",
-          "Instal ulang WhatsApp dari sumber resmi"
+          "Instal ulang WhatsApp atau WA Business dari Google Play dengan panduan PiP"
         ],
         [
-          "Memulihkan",
-          "Ikuti panduan pemulihan WhatsApp dan verifikasi data Anda"
+          "Pulihkan & periksa",
+          "Ikuti panduan mengambang PiP lalu periksa chat, media, dan panggilan"
         ]
       ],
       "checklist": [
         "Android 8.0 atau lebih baru dengan dukungan USB OTG",
-        "Kabel data yang cocok untuk kedua ponsel",
-        "Cadangan terpisah dari setiap obrolan untuk disimpan di telepon tujuan",
-        "Baterai cukup dan penyimpanan gratis di kedua ponsel"
+        "Kabel data USB-C ke Lightning atau USB-C (atau adaptor OTG)",
+        "Cadangan terpisah untuk chat yang ingin disimpan di Android tujuan",
+        "iPhone tidak terkunci, baterai cukup, dan ruang kosong memadai di kedua ponsel"
       ]
     },
     "a2i": {
       "title": [
         "Pindah dari Android.",
-        "Lanjutkan di iPhone."
+        "Lanjut di iPhone."
       ],
-      "description": "Buat cadangan terenkripsi di Android dan masukkan kuncinya saat diminta. TransGuru mengkonversi data dan mentransfernya ke iPhone melalui kabel data.",
+      "description": "Buat cadangan terenkripsi di Android lalu buka dengan pemindaian OCR offline dari tangkapan layar, tempel, atau ketik kunci 64 digit. TransGuru mengonversi secara lokal dan mengirim ke iPhone lewat kabel USB.",
       "method": "Kabel data USB",
       "icon": "usb",
       "overview": [
         [
-          "Siapkan cadangan Android",
-          "Ikuti panduan untuk membuat cadangan dan menyimpan kunci enkripsinya."
+          "Siapkan & pindai kunci 64 digit",
+          "Buat cadangan terenkripsi di Android dan pindai tangkapan layar kunci secara offline di perangkat."
         ],
         [
-          "Dekripsi dan konversi",
-          "Proses backup pada ponsel Android dan siapkan untuk iPhone."
+          "Dekripsi & konversi lokal",
+          "Dekripsi dan siapkan paket pemulihan iPhone langsung di ponsel Android Anda."
         ],
         [
-          "Hubungkan dan transfer",
-          "Periksa iPhone, transfer data, lalu verifikasi chat Anda."
+          "Hubungkan & kirim via USB",
+          "Periksa iPhone lewat kabel USB, kirim chat dan media, lalu periksa setelah mulai ulang."
         ]
       ],
       "requirements": [
-        "Ponsel Android sumber dan iPhone tujuan",
-        "Kunci enkripsi 64 karakter yang benar untuk cadangan saat ini",
-        "Ponsel Android dengan dukungan USB OTG dan kabel data yang kompatibel"
+        "Ponsel sumber Android 8.0+ dengan USB OTG dan iPhone tujuan",
+        "Kunci enkripsi 64 digit Anda (OCR tangkapan layar offline, tempel, atau input manual)",
+        "Kabel data USB kompatibel, baterai cukup, dan penyimpanan kosong"
       ],
-      "caution": "Rute ini menggantikan data WhatsApp di iPhone. Itu tidak dapat menggabungkan cadangan dengan obrolan yang ada. Simpan salinan data penting secara terpisah terlebih dahulu.",
+      "caution": "Rute ini menggantikan data WhatsApp di iPhone tujuan dan tidak menggabungkan chat lama. Simpan cadangan iPhone terpisah terlebih dahulu.",
       "steps": [
         [
           "Cadangkan di Android",
-          "Buat cadangan terenkripsi dan pilih akun"
+          "Buat cadangan terenkripsi WhatsApp atau WA Business dan pilih akun"
         ],
         [
-          "Masukkan kuncinya",
-          "Masukkan dan verifikasi kunci enkripsi cadangan"
+          "Pindai atau masukkan kunci",
+          "Pindai tangkapan layar tersimpan secara offline dengan OCR, tempel, atau ketik 64 digit"
         ],
         [
-          "Dekripsi dan konversi",
-          "Memproses dan menyiapkan data pada Android"
+          "Dekripsi & konversi",
+          "Dekripsi dan siapkan paket pemulihan iPhone secara lokal di Android"
         ],
         [
-          "Bersiaplah untuk mentransfer",
-          "Ikuti panduan untuk masuk dan memeriksa pengaturan pada iPhone"
+          "Siapkan iPhone",
+          "Masuk dan matikan Lacak di iPhone sesuai panduan"
         ],
         [
-          "Menghubungkan",
-          "Hubungkan kedua ponsel dengan kabel data"
+          "Hubungkan",
+          "Sambungkan kedua ponsel dengan kabel data USB yang sesuai"
         ],
         [
-          "Jalankan pemeriksaan terakhir",
-          "Periksa apakah iPhone sudah siap"
+          "Pemeriksaan akhir",
+          "Pastikan koneksi, ruang penyimpanan, dan kesiapan iPhone sebelum menulis"
         ],
         [
-          "Transfer",
-          "Jaga agar ponsel tetap terhubung, lalu verifikasi obrolan dan media"
+          "Transfer & periksa",
+          "Biarkan kabel USB terpasang hingga iPhone mulai ulang dan cek chat Anda"
         ]
       ],
       "checklist": [
         "Android 8.0 atau lebih baru dengan dukungan USB OTG",
-        "Kunci enkripsi 64 karakter yang benar untuk cadangan saat ini",
-        "Salinan terpisah dari data penting WhatsApp di iPhone, dengan pemahaman bahwa pemulihan akan menggantikannya",
-        "Kabel data, baterai cukup, dan penyimpanan kosong cukup"
+        "Kunci enkripsi 64 digit Anda (tangkapan layar untuk OCR offline atau ketik manual)",
+        "Cadangan terpisah chat WhatsApp di iPhone (pemulihan menggantikan data)",
+        "Kabel data sesuai, baterai cukup, dan ruang kosong memadai"
+      ]
+    },
+    "a2a": {
+      "title": [
+        "Android ke Android.",
+        "Nirkabel lewat kode QR."
+      ],
+      "description": "Pasang TransGuru di kedua ponsel Android lalu pindai kode QR untuk mentransfer lewat Wi-Fi lokal atau hotspot langsung—tanpa kabel. Transfer lokal terenkripsi otomatis berlanjut jika terputus.",
+      "method": "QR nirkabel · Wi-Fi lokal / hotspot",
+      "icon": "wifi-high",
+      "overview": [
+        [
+          "Pilih ponsel baru & lama",
+          "Pasang TransGuru di kedua Android, pilih peran, dan periksa cadangan lokal."
+        ],
+        [
+          "Pindai QR untuk terhubung",
+          "Tampilkan QR di ponsel baru dan pindai dari ponsel lama lewat hotspot atau Wi-Fi."
+        ],
+        [
+          "Transfer dengan lanjut otomatis",
+          "Kirim chat dan media dengan lanjut otomatis saat terputus, lalu pulihkan di WhatsApp."
+        ]
+      ],
+      "requirements": [
+        "TransGuru terpasang di kedua ponsel Android 8.0+",
+        "Kamera (pindai QR) dan Perangkat Terdekat / Lokasi (Android ≤ 12) atau Wi-Fi yang sama",
+        "Kata sandi atau kunci 64 digit bila cadangan terenkripsi ujung-ke-ujung aktif"
+      ],
+      "caution": "Jangan hapus ponsel lama dan simpan kunci atau kata sandi. Jika terputus, data yang sudah masuk tetap tersimpan untuk dilanjutkan saat memindai ulang.",
+      "steps": [
+        [
+          "Pilih peran & cadangan",
+          "Pilih Ponsel baru dan Ponsel lama di masing-masing Android dan temukan cadangan lokal"
+        ],
+        [
+          "Izinkan akses lokal",
+          "Berikan akses folder, Kamera untuk pindai QR, dan Perangkat Terdekat / Wi-Fi"
+        ],
+        [
+          "Instal ulang di ponsel baru",
+          "Hapus dan instal ulang WhatsApp atau WA Business dari Google Play tanpa membukanya dulu"
+        ],
+        [
+          "Pindai QR",
+          "Arahkan ponsel lama ke kode QR ponsel baru lewat hotspot langsung atau Wi-Fi sama"
+        ],
+        [
+          "Kirim & lanjutkan",
+          "Kirim chat dan media terenkripsi secara lokal; pindai ulang jika terhenti"
+        ],
+        [
+          "Pulihkan & periksa",
+          "Buka WhatsApp di ponsel baru, masukkan kunci bila ada, dan pulihkan chat"
+        ]
+      ],
+      "checklist": [
+        "Android 8.0 atau lebih baru dengan TransGuru terpasang di kedua ponsel",
+        "Wi-Fi aktif untuk hotspot langsung atau jaringan Wi-Fi yang sama (tanpa kabel)",
+        "Cadangan lokal siap di ponsel lama beserta kunci 64 digit atau kata sandi",
+        "Baterai dan ruang penyimpanan cukup di kedua ponsel Android"
       ]
     }
   },
   "ui": {
-    "expandSteps": "Lihat semua tahapan {count}",
+    "expandSteps": "Lihat semua {count} tahap",
     "collapseSteps": "Sembunyikan panduan lengkap",
-    "stageCount": "Tahapan yang dipandu {count}",
+    "stageCount": "{count} tahap terpandu",
     "progress": "{count} dari 4 siap",
-    "complete": "4 dari 4 siap. Anda dapat memulainya setelah rilis publik.",
+    "complete": "4 dari 4 siap. Unduh TransGuru di Google Play untuk memulai.",
     "openMenu": "Buka menu navigasi",
     "closeMenu": "Tutup menu navigasi"
   }

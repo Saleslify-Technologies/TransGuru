@@ -2,145 +2,206 @@
   "routes": {
     "i2a": {
       "title": [
-        "Beralih dari iPhone.",
-        "Teruskan pada Android."
+        "Pindah dari iPhone.",
+        "Teruskan di Android."
       ],
-      "description": "Buka TransGuru pada Android dan sambungkan iPhone dengan kabel data. Ikuti panduan untuk membuat sandaran dan menukar data anda, kemudian pulihkan sembang anda dalam WhatsApp.",
+      "description": "Buka TransGuru pada Android 8.0+ dan sambung iPhone anda dengan kabel data USB-C ke Lightning atau USB-C. Sandar dan tukar secara setempat, sambung semula pemindahan yang terhenti tanpa menyambung iPhone lagi, dan ikuti panduan Picture-in-Picture (PiP).",
       "method": "Kabel data USB",
       "icon": "usb",
       "overview": [
         [
-          "Sambungkan kedua-dua telefon",
-          "Sambungkan kabel dan percayakan peranti Android pada iPhone anda."
+          "Sambung kedua-dua telefon",
+          "Pasang kabel USB data dan ketik Percaya pada iPhone yang tidak berkunci."
         ],
         [
-          "Sandarkan dan tukar",
-          "Semak tetapan sandaran dan pilih akaun untuk dialihkan."
+          "Sandar & tukar setempat",
+          "Pilih WhatsApp atau WA Business, tukar pada peranti, dan sambung semula tanpa iPhone jika perlu."
         ],
         [
-          "Pulihkan pada telefon baharu",
-          "Ikuti panduan untuk memasang WhatsApp dan memulihkan sandaran."
+          "Pulih dengan panduan PiP",
+          "Pasang semula daripada Google Play dan ikuti panduan terapung Picture-in-Picture."
         ]
       ],
       "requirements": [
-        "Telefon Android yang menyokong USB OTG",
-        "Kabel yang menyokong pemindahan data",
-        "iPhone yang tidak berkunci dan bateri yang mencukupi pada kedua-dua telefon"
+        "Telefon Android 8.0+ yang menyokong USB OTG",
+        "Kabel data USB-C ke Lightning atau USB-C (atau penyesuai OTG)",
+        "iPhone tidak berkunci serta bateri dan storan mencukupi pada kedua-dua telefon"
       ],
-      "caution": "Sebelum anda memulihkan, sandarkan sebarang sembang yang anda perlukan untuk disimpan pada telefon destinasi. Penghijrahan tidak menggabungkan sembang.",
+      "caution": "Pemasangan semula dan pemulihan menggantikan sembang pada Android sasaran dan bukannya menggabungkan. Sandar sembang penting dahulu.",
       "steps": [
         [
           "Sambung",
-          "Sambungkan kabel dan percayakan peranti Android pada iPhone anda"
+          "Pasang kabel data USB dan ketik Percaya pada iPhone anda"
         ],
         [
           "Semak sandaran",
-          "Ikuti panduan untuk menyemak sandaran yang disulitkan dan tetapan Cari Saya"
+          "Semak sandaran disulitkan dan tetapan Cari mengikut panduan"
         ],
         [
-          "sandarkan",
-          "Sandarkan dan baca data sembang anda"
+          "Sandaran setempat",
+          "Cipta sandaran iPhone setempat di Android dengan pilihan jimat bateri OLED"
         ],
         [
-          "Bersedia untuk memulihkan",
-          "Pilih akaun, pratonton data dan sahkan penggantian"
+          "Pratonton & sahkan",
+          "Pilih WhatsApp atau WA Business, semak sembang dan sahkan penggantian"
         ],
         [
           "Nyahpasang",
-          "Ikuti panduan untuk menyahpasang WhatsApp daripada telefon destinasi"
+          "Nyahpasang aplikasi sasaran mengikut panduan sebelum memulihkan"
         ],
         [
-          "Tukar",
-          "Buat sandaran yang Android boleh pulihkan"
+          "Tukar & pilih folder",
+          "Tukar secara setempat dan beri akses Android/media melalui pemilih folder sistem (Android 11+)"
         ],
         [
           "Pasang semula",
-          "Pasang semula WhatsApp daripada sumber rasmi"
+          "Pasang semula WhatsApp atau WA Business dari Google Play dengan panduan PiP"
         ],
         [
-          "Pulihkan",
-          "Ikuti panduan pemulihan WhatsApp dan sahkan data anda"
+          "Pulih & sahkan",
+          "Ikuti panduan terapung PiP dan semak sembang, media serta panggilan"
         ]
       ],
       "checklist": [
-        "Android 8.0 atau lebih baru dengan sokongan USB OTG",
-        "Kabel data yang sesuai dengan kedua-dua telefon",
-        "Sandaran berasingan bagi sebarang sembang untuk disimpan di telefon destinasi",
-        "Bateri yang mencukupi dan storan percuma pada kedua-dua telefon"
+        "Android 8.0 atau lebih baharu dengan sokongan USB OTG",
+        "Kabel data USB-C ke Lightning atau USB-C (atau penyesuai OTG)",
+        "Sandaran berasingan bagi sembang yang ingin disimpan pada Android sasaran",
+        "iPhone tidak berkunci, bateri mencukupi dan ruang storan kosong pada kedua-dua telefon"
       ]
     },
     "a2i": {
       "title": [
-        "Beralih dari Android.",
-        "Teruskan pada iPhone."
+        "Pindah dari Android.",
+        "Teruskan di iPhone."
       ],
-      "description": "Buat sandaran yang disulitkan pada Android dan masukkan kuncinya apabila digesa. TransGuru menukar data dan memindahkannya ke iPhone melalui kabel data.",
+      "description": "Cipta sandaran disulitkan di Android dan buka kuncinya dengan imbasan OCR luar talian daripada tangkapan skrin, tampal atau taip kunci 64 digit. TransGuru menukar secara setempat dan memindah ke iPhone melalui kabel USB.",
       "method": "Kabel data USB",
       "icon": "usb",
       "overview": [
         [
-          "Sediakan sandaran Android",
-          "Ikuti panduan untuk membuat sandaran dan menyimpan kunci penyulitannya."
+          "Sedia & imbas kunci 64 digit",
+          "Cipta sandaran disulitkan di Android dan imbas tangkapan skrin kunci luar talian pada peranti."
         ],
         [
-          "Nyahsulit dan tukar",
-          "Proseskan sandaran pada telefon Android dan sediakannya untuk iPhone."
+          "Nyahsulit & tukar setempat",
+          "Nyahsulit dan sediakan pakej pemulihan iPhone terus pada telefon Android anda."
         ],
         [
-          "Sambung dan pindahkan",
-          "Semak iPhone, pindahkan data, kemudian sahkan sembang anda."
+          "Sambung & pindah melalui USB",
+          "Sahkan iPhone melalui kabel USB, pindah sembang dan media, lalu semak selepas mula semula."
         ]
       ],
       "requirements": [
-        "Sumber Android telefon dan destinasi iPhone",
-        "Kunci penyulitan 64 aksara yang betul untuk sandaran semasa",
-        "Telefon Android dengan sokongan USB OTG dan kabel data yang serasi"
+        "Telefon sumber Android 8.0+ dengan USB OTG dan iPhone sasaran",
+        "Kunci penyulitan 64 digit anda (imbasan OCR tangkapan skrin luar talian, tampal atau manual)",
+        "Kabel data USB serasi, bateri mencukupi dan ruang storan kosong"
       ],
-      "caution": "Laluan ini menggantikan data WhatsApp pada iPhone. Ia tidak boleh menggabungkan sandaran dengan sembang sedia ada. Simpan salinan data penting yang berasingan dahulu.",
+      "caution": "Laluan ini menggantikan data WhatsApp pada iPhone sasaran dan tidak menggabungkan sembang sedia ada. Simpan sandaran iPhone berasingan dahulu.",
       "steps": [
         [
-          "Sandarkan pada Android",
-          "Buat sandaran yang disulitkan dan pilih akaun"
+          "Sandar di Android",
+          "Cipta sandaran disulitkan WhatsApp atau WA Business dan pilih akaun"
         ],
         [
-          "Masukkan kunci",
-          "Masukkan dan sahkan kunci penyulitan sandaran"
+          "Imbas atau masuk kunci",
+          "Imbas tangkapan skrin tersimpan luar talian dengan OCR peranti, tampal atau taip 64 digit"
         ],
         [
-          "Nyahsulit dan tukar",
-          "Proses dan sediakan data pada Android"
+          "Nyahsulit & tukar",
+          "Nyahsulit dan sediakan pakej pemulihan iPhone secara setempat di Android"
         ],
         [
-          "Bersedia untuk memindahkan",
-          "Ikuti panduan untuk log masuk dan semak tetapan pada iPhone"
+          "Sediakan iPhone",
+          "Log masuk dan matikan Cari pada iPhone mengikut panduan"
         ],
         [
           "Sambung",
-          "Sambungkan kedua-dua telefon dengan kabel data"
+          "Sambungkan kedua-dua telefon dengan kabel data USB serasi"
         ],
         [
-          "Jalankan pemeriksaan akhir",
-          "Semak bahawa iPhone sudah sedia"
+          "Semakan akhir",
+          "Sahkan sambungan, ruang storan dan kesediaan iPhone sebelum menulis"
         ],
         [
-          "Pemindahan",
-          "Pastikan telefon disambungkan, kemudian sahkan sembang dan media"
+          "Pindah & sahkan",
+          "Biarkan kabel USB disambung sehingga iPhone dimulakan semula dan semak sembang"
         ]
       ],
       "checklist": [
-        "Android 8.0 atau lebih baru dengan sokongan USB OTG",
-        "Kunci penyulitan 64 aksara yang betul untuk sandaran semasa",
-        "Salinan berasingan data WhatsApp yang penting pada iPhone, dengan pemahaman bahawa memulihkan menggantikannya",
-        "Kabel data, bateri yang mencukupi dan storan percuma yang mencukupi"
+        "Android 8.0 atau lebih baharu dengan sokongan USB OTG",
+        "Kunci penyulitan 64 digit anda (tangkapan skrin untuk OCR luar talian atau masuk manual)",
+        "Sandaran berasingan sembang WhatsApp pada iPhone (pemulihan menggantikan data)",
+        "Kabel data serasi, bateri mencukupi dan ruang kosong mencukupi"
+      ]
+    },
+    "a2a": {
+      "title": [
+        "Android ke Android.",
+        "Tanpa wayar melalui QR."
+      ],
+      "description": "Pasang TransGuru pada kedua-dua telefon Android dan imbas kod QR untuk memindah melalui Wi-Fi setempat atau hotspot terus—tanpa kabel. Pemindahan setempat disulitkan bersambung semula secara automatik jika terputus.",
+      "method": "QR tanpa wayar · Wi-Fi setempat / hotspot",
+      "icon": "wifi-high",
+      "overview": [
+        [
+          "Pilih telefon baharu & lama",
+          "Pasang TransGuru pada kedua-dua Android, pilih peranan dan semak sandaran setempat."
+        ],
+        [
+          "Imbas QR untuk sambung",
+          "Papar kod QR pada telefon baharu dan imbas dari telefon lama melalui hotspot atau Wi-Fi."
+        ],
+        [
+          "Pindah dengan sambung semula",
+          "Hantar sembang dan media dengan sambung semula automatik jika terganggu, lalu pulih dalam WhatsApp."
+        ]
+      ],
+      "requirements": [
+        "TransGuru dipasang pada kedua-dua telefon Android 8.0+",
+        "Kamera (imbas QR) dan Peranti Berdekatan / Lokasi (Android ≤ 12) atau Wi-Fi yang sama",
+        "Kata laluan atau kunci 64 digit jika sandaran disulitkan hujung-ke-hujung aktif"
+      ],
+      "caution": "Biarkan telefon lama tidak disentuh dan simpan kunci atau kata laluan. Jika terputus, data yang diterima disimpan supaya imbasan semula dapat menyambung.",
+      "steps": [
+        [
+          "Pilih peranan & sandaran",
+          "Pilih Telefon baharu dan Telefon lama pada setiap Android dan cari sandaran setempat"
+        ],
+        [
+          "Beri kebenaran setempat",
+          "Benarkan akses folder, Kamera untuk imbas QR dan Peranti Berdekatan / Wi-Fi"
+        ],
+        [
+          "Pasang semula di telefon baharu",
+          "Nyahpasang dan pasang semula WhatsApp atau WA Business dari Google Play tanpa membukanya"
+        ],
+        [
+          "Imbas QR",
+          "Halakan telefon lama ke kod QR telefon baharu melalui hotspot langsung atau Wi-Fi sama"
+        ],
+        [
+          "Pindah & sambung semula",
+          "Hantar sembang dan media disulitkan secara setempat; imbas semula jika terhenti"
+        ],
+        [
+          "Pulih & sahkan",
+          "Buka WhatsApp di telefon baharu, masukkan kunci jika ada dan pulihkan sembang"
+        ]
+      ],
+      "checklist": [
+        "Android 8.0 atau lebih baharu dengan TransGuru dipasang pada kedua-dua telefon",
+        "Wi-Fi dihidupkan untuk hotspot terus atau rangkaian Wi-Fi yang sama (tiada kabel)",
+        "Sandaran setempat sedia pada telefon lama serta kunci 64 digit atau kata laluan",
+        "Bateri mencukupi dan ruang kosong pada kedua-dua telefon Android"
       ]
     }
   },
   "ui": {
-    "expandSteps": "Lihat semua peringkat {count}",
+    "expandSteps": "Lihat semua {count} peringkat",
     "collapseSteps": "Sembunyikan panduan penuh",
     "stageCount": "{count} peringkat berpandu",
     "progress": "{count} daripada 4 sedia",
-    "complete": "4 daripada 4 sedia. Anda boleh bermula selepas keluaran awam.",
+    "complete": "4 daripada 4 sedia. Muat turun TransGuru di Google Play untuk bermula.",
     "openMenu": "Buka menu navigasi",
     "closeMenu": "Tutup menu navigasi"
   }

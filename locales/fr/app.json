@@ -5,68 +5,68 @@
         "Quittez l’iPhone.",
         "Continuez sur Android."
       ],
-      "description": "Ouvrez TransGuru sur Android et connectez l’iPhone avec un câble de données. Suivez le guide pour sauvegarder et convertir vos données, puis restaurez vos discussions dans WhatsApp.",
-      "method": "Câble de données USB",
+      "description": "Ouvrez TransGuru sur Android 8.0+ et reliez l’iPhone avec un câble USB-C vers Lightning ou USB-C. Sauvegardez et convertissez localement, reprenez sans rebrancher l’iPhone si besoin et suivez le guide Image dans l’image (PiP) pour restaurer.",
+      "method": "Câble USB de données",
       "icon": "usb",
       "overview": [
         [
           "Connectez les deux téléphones",
-          "Branchez le câble et, sur votre iPhone, faites confiance à l’appareil Android."
+          "Branchez un câble USB de données et touchez Faire confiance sur votre iPhone déverrouillé."
         ],
         [
-          "Sauvegardez et convertissez",
-          "Vérifiez les réglages de sauvegarde et sélectionnez le compte à transférer."
+          "Sauvegarde et conversion locales",
+          "Choisissez WhatsApp ou WA Business, convertissez sur l’appareil et reprenez sans iPhone si interrompu."
         ],
         [
-          "Restaurez sur le nouveau téléphone",
-          "Suivez le guide pour installer WhatsApp et restaurer la sauvegarde."
+          "Restauration guidée en PiP",
+          "Réinstallez depuis Google Play et suivez le guide flottant Image dans l’image."
         ]
       ],
       "requirements": [
-        "Un téléphone Android compatible USB OTG",
-        "Un câble compatible avec le transfert de données",
-        "Un iPhone déverrouillé et une batterie suffisamment chargée sur les deux téléphones"
+        "Un téléphone Android 8.0+ compatible USB OTG",
+        "Un câble de données USB-C vers Lightning ou USB-C (ou adaptateur OTG)",
+        "Un iPhone déverrouillé et assez de batterie et d’espace sur les deux appareils"
       ],
-      "caution": "Avant la restauration, sauvegardez les discussions à conserver sur le téléphone de destination. La migration ne fusionne pas les discussions.",
+      "caution": "La réinstallation et restauration remplacent les discussions de l’Android cible sans les fusionner. Sauvegardez vos discussions avant.",
       "steps": [
         [
-          "Connexion",
-          "Branchez le câble et, sur votre iPhone, faites confiance à l’appareil Android"
+          "Connecter",
+          "Branchez le câble USB et touchez Faire confiance sur votre iPhone"
         ],
         [
-          "Vérification de la sauvegarde",
-          "Suivez le guide pour vérifier la sauvegarde chiffrée et les réglages de Localiser"
+          "Vérifier la sauvegarde",
+          "Vérifiez la sauvegarde chiffrée et Localiser selon le guide"
         ],
         [
-          "Sauvegarde",
-          "Sauvegardez et lisez les données de vos discussions"
+          "Sauvegarde locale",
+          "Créez une sauvegarde locale sur Android avec mode économie OLED"
         ],
         [
-          "Préparation de la restauration",
-          "Sélectionnez un compte, prévisualisez les données et confirmez le remplacement"
+          "Prévisualiser et confirmer",
+          "Choisissez WhatsApp ou WA Business, vérifiez et confirmez le remplacement"
         ],
         [
-          "Désinstallation",
-          "Suivez le guide pour désinstaller WhatsApp du téléphone de destination"
+          "Désinstaller",
+          "Désinstallez l’app cible selon le guide avant la restauration"
         ],
         [
-          "Conversion",
-          "Créez une sauvegarde qu’Android peut restaurer"
+          "Convertir et autoriser",
+          "Convertissez localement et sélectionnez Android/media via le sélecteur système (Android 11+)"
         ],
         [
-          "Réinstallation",
-          "Réinstallez WhatsApp depuis une source officielle"
+          "Réinstaller",
+          "Réinstallez WhatsApp ou WA Business sur Google Play avec le guide PiP"
         ],
         [
-          "Restauration",
-          "Suivez le guide de restauration WhatsApp et vérifiez vos données"
+          "Restaurer et vérifier",
+          "Suivez le guide flottant PiP et vérifiez discussions, médias et appels"
         ]
       ],
       "checklist": [
-        "Android 8.0 ou version ultérieure avec prise en charge d’USB OTG",
-        "Un câble de données adapté aux deux téléphones",
-        "Une sauvegarde distincte des discussions à conserver sur le téléphone de destination",
-        "Une batterie suffisamment chargée et assez d’espace libre sur les deux téléphones"
+        "Android 8.0 ou ultérieur compatible USB OTG",
+        "Câble de données USB-C vers Lightning ou USB-C (ou adaptateur OTG)",
+        "Sauvegarde distincte des discussions à garder sur l’Android cible",
+        "iPhone déverrouillé, batterie suffisante et espace libre sur les deux appareils"
       ]
     },
     "a2i": {
@@ -74,64 +74,125 @@
         "Quittez Android.",
         "Continuez sur iPhone."
       ],
-      "description": "Créez une sauvegarde chiffrée sur Android et saisissez sa clé lorsque vous y êtes invité. TransGuru convertit les données et les transfère vers l’iPhone à l’aide d’un câble de données.",
-      "method": "Câble de données USB",
+      "description": "Créez une sauvegarde chiffrée sur Android et déverrouillez-la par scan OCR hors ligne de votre capture, collage ou saisie de la clé 64 chiffres. TransGuru convertit en local et transfère vers l’iPhone par câble USB.",
+      "method": "Câble USB de données",
       "icon": "usb",
       "overview": [
         [
-          "Préparez la sauvegarde Android",
-          "Suivez le guide pour créer une sauvegarde et enregistrer sa clé de chiffrement."
+          "Préparez et scannez la clé 64 chiffres",
+          "Créez une sauvegarde chiffrée et scannez sa capture hors ligne sur l’appareil (ou saisissez-la)."
         ],
         [
-          "Déchiffrez et convertissez",
-          "Traitez la sauvegarde sur le téléphone Android et préparez-la pour l’iPhone."
+          "Déchiffrez et convertissez en local",
+          "Déchiffrez et préparez le paquet de restauration iPhone directement sur Android."
         ],
         [
-          "Connectez et transférez",
-          "Vérifiez l’iPhone, transférez les données, puis contrôlez vos discussions."
+          "Connectez et transférez en USB",
+          "Vérifiez l’iPhone par câble USB, transférez vos données puis contrôlez après redémarrage."
         ]
       ],
       "requirements": [
-        "Le téléphone Android source et l’iPhone de destination",
-        "La bonne clé de chiffrement de 64 caractères pour la sauvegarde actuelle",
-        "Un téléphone Android compatible USB OTG et un câble de données compatible"
+        "Android 8.0+ source avec USB OTG et iPhone cible",
+        "Votre clé de chiffrement 64 chiffres (scan OCR hors ligne, collage ou saisie)",
+        "Câble USB compatible données, batterie et stockage suffisant"
       ],
-      "caution": "Ce parcours remplace les données WhatsApp sur l’iPhone. Il ne peut pas fusionner la sauvegarde avec les discussions existantes. Enregistrez d’abord une copie distincte des données importantes.",
+      "caution": "Cet itinéraire remplace les données WhatsApp de l’iPhone cible sans fusionner les discussions. Faites une sauvegarde préalable.",
       "steps": [
         [
-          "Sauvegarde sur Android",
-          "Créez une sauvegarde chiffrée et sélectionnez un compte"
+          "Sauvegarde Android",
+          "Créez une sauvegarde chiffrée WhatsApp ou WA Business et choisissez le compte"
         ],
         [
-          "Saisie de la clé",
-          "Saisissez et vérifiez la clé de chiffrement de la sauvegarde"
+          "Scanner ou saisir la clé",
+          "Scannez la capture hors ligne via OCR local, collez ou saisissez les 64 chiffres"
         ],
         [
-          "Déchiffrement et conversion",
-          "Traitez et préparez les données sur Android"
+          "Déchiffrer et convertir",
+          "Déchiffrez et préparez le paquet iPhone localement sur Android"
         ],
         [
-          "Préparation du transfert",
-          "Suivez le guide pour vous connecter et vérifier les réglages sur l’iPhone"
+          "Préparer l’iPhone",
+          "Connectez-vous et désactivez Localiser sur l’iPhone selon le guide"
         ],
         [
-          "Connexion",
-          "Connectez les deux téléphones avec un câble de données"
+          "Connecter",
+          "Reliez les deux téléphones avec un câble USB de données"
         ],
         [
-          "Dernières vérifications",
-          "Vérifiez que l’iPhone est prêt"
+          "Vérifications finales",
+          "Contrôlez la connexion, l’espace et la préparation de l’iPhone"
         ],
         [
-          "Transfert",
-          "Gardez les téléphones connectés, puis vérifiez les discussions et les médias"
+          "Transférer et vérifier",
+          "Gardez le câble branché jusqu’au redémarrage de l’iPhone et vérifiez les chats"
         ]
       ],
       "checklist": [
-        "Android 8.0 ou version ultérieure avec prise en charge d’USB OTG",
-        "La bonne clé de chiffrement de 64 caractères pour la sauvegarde actuelle",
-        "Une copie distincte des données WhatsApp importantes sur l’iPhone, sachant que la restauration les remplace",
-        "Un câble de données, une batterie suffisamment chargée et assez d’espace libre"
+        "Android 8.0 ou ultérieur compatible USB OTG",
+        "Votre clé 64 chiffres (capture pour OCR hors ligne ou saisie manuelle)",
+        "Sauvegarde distincte des chats sur l’iPhone (la restauration remplace les données)",
+        "Câble de données compatible, batterie suffisante et espace libre"
+      ]
+    },
+    "a2a": {
+      "title": [
+        "D’Android à Android.",
+        "Sans fil par QR code."
+      ],
+      "description": "Installez TransGuru sur les deux Android et scannez le QR code pour transférer via Wi-Fi local ou point d’accès direct, sans câble. Le transfert local chiffré reprend automatiquement en cas de coupure.",
+      "method": "QR sans fil · Wi-Fi local / point d’accès",
+      "icon": "wifi-high",
+      "overview": [
+        [
+          "Choisissez nouveau et ancien",
+          "Installez TransGuru sur les deux Android, choisissez les rôles et vérifiez la sauvegarde."
+        ],
+        [
+          "Scannez le QR pour connecter",
+          "Affichez le QR sur le nouveau téléphone et scannez-le avec l’ancien via Wi-Fi ou point d’accès."
+        ],
+        [
+          "Transférez avec reprise auto",
+          "Envoyez discussions et médias avec reprise automatique, puis restaurez dans WhatsApp."
+        ]
+      ],
+      "requirements": [
+        "TransGuru installé sur les deux téléphones Android 8.0+",
+        "Appareil photo (scan QR) et Appareils à proximité / Localisation (Android ≤ 12) ou même Wi-Fi",
+        "Mot de passe ou clé 64 chiffres si la sauvegarde chiffrée de bout en bout est activée"
+      ],
+      "caution": "Conservez l’ancien téléphone intact et votre clé/mot de passe. En cas de coupure, les données reçues sont conservées pour reprendre en scannant à nouveau.",
+      "steps": [
+        [
+          "Rôles et sauvegarde",
+          "Choisissez Nouveau téléphone et Ancien téléphone puis repérez la sauvegarde locale"
+        ],
+        [
+          "Accorder les permissions locales",
+          "Autorisez l’accès dossier, l’appareil photo et Appareils à proximité / Wi-Fi"
+        ],
+        [
+          "Réinstaller sur le nouveau",
+          "Désinstallez et réinstallez WhatsApp ou WA Business depuis Google Play sans l’ouvrir"
+        ],
+        [
+          "Scanner le QR",
+          "Scannez le QR code du nouveau téléphone via point d’accès local ou même Wi-Fi"
+        ],
+        [
+          "Transfert et reprise",
+          "Transférez localement de façon chiffrée ; scannez à nouveau pour reprendre si interrompu"
+        ],
+        [
+          "Restaurer et vérifier",
+          "Ouvrez WhatsApp sur le nouveau téléphone, entrez la clé si besoin et vérifiez"
+        ]
+      ],
+      "checklist": [
+        "Android 8.0+ avec TransGuru installé sur les deux téléphones",
+        "Wi-Fi activé pour point d’accès direct ou même réseau Wi-Fi (sans câble)",
+        "Sauvegarde locale prête sur l’ancien téléphone plus clé 64 chiffres ou mot de passe",
+        "Batterie suffisante et espace libre sur les deux appareils Android"
       ]
     }
   },
@@ -139,8 +200,8 @@
     "expandSteps": "Voir les {count} étapes",
     "collapseSteps": "Masquer le guide complet",
     "stageCount": "{count} étapes guidées",
-    "progress": "{count} sur 4 prêts",
-    "complete": "4 sur 4 prêts. Vous pourrez commencer après la sortie publique.",
+    "progress": "{count} sur 4 prêtes",
+    "complete": "4 sur 4 prêtes. Téléchargez TransGuru sur Google Play pour commencer.",
     "openMenu": "Ouvrir le menu de navigation",
     "closeMenu": "Fermer le menu de navigation"
   }

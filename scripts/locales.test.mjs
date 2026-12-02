@@ -285,10 +285,109 @@ test("published transfer routes match the current Android app", () => {
   for (const localeId of requestedLocaleIds) {
     const { routes } = catalogs.get(`${localeId}/app`);
     assert.match(catalogs.get(`${localeId}/home`)["home.p.051"], /8\.0/u);
-    assert.deepEqual(Object.keys(routes).sort(), ["a2i", "i2a"], localeId);
+    assert.deepEqual(
+      Object.keys(routes).sort(),
+      ["a2a", "a2i", "i2a"],
+      localeId,
+    );
+    assert.equal(routes.a2a.icon, "wifi-high", `${localeId} a2a icon`);
     for (const route of Object.values(routes)) {
-      assert.match(route.checklist[0], /8\.0/u, `${localeId} minimum Android version`);
+      assert.match(
+        route.checklist[0],
+        /8\.0/u,
+        `${localeId} minimum Android version`,
+      );
       assert.doesNotMatch(route.checklist[0], /7\.0/u);
     }
+  }
+});
+
+test("localized catalogs contain no stale All files access or MANAGE_EXTERNAL_STORAGE claims", () => {
+  const forbidden = /\ball\s+files\s+access\b|MANAGE_EXTERNAL_STORAGE/iu;
+  for (const localeId of requestedLocaleIds) {
+    for (const catalogName of catalogNames) {
+      visitStrings(
+        catalogs.get(`${localeId}/${catalogName}`),
+        (value, location) => {
+          assert.doesNotMatch(
+            value,
+            forbidden,
+            `${localeId}/${catalogName}:${location} contains stale All files access reference`,
+          );
+        },
+      );
+    }
+  }
+});
+
+test("localized homepages include Google Play link and supported/excluded data matrix", () => {
+  const playUrl =
+    "https://play.google.com/store/apps/details?id=com.transguru.phonetransfer";
+  for (const localeId of requestedLocaleIds) {
+    const home = catalogs.get(`${localeId}/home`);
+    assert.ok(
+      home["home.p.061"].includes(playUrl),
+      `${localeId}/home FAQ download missing Google Play URL`,
+    );
+    for (const suffix of [
+      "title",
+      "subtitle",
+      "colCategory",
+      "colSupported",
+      "colExcluded",
+      "row1Cat",
+      "row1Sup",
+      "row1Exc",
+      "row2Cat",
+      "row2Sup",
+      "row2Exc",
+      "row3Cat",
+      "row3Sup",
+      "row3Exc",
+      "row4Cat",
+      "row4Sup",
+      "row4Exc",
+    ]) {
+      assert.ok(
+        home[`home.matrix.${suffix}`]?.trim().length > 0,
+        `${localeId}/home missing matrix field ${suffix}`,
+      );
+    }
+  }
+});
+
+test("localized attribution and privacy disclosures do not claim global AD_ID collection is disabled", () => {
+  const globalDisableClaim =
+    /with advertising ID collection disabled|advertising IDs are not collected|不收集广告\s*ID|广告\s*ID\s*收集已关闭|已停用廣告\s*ID\s*收集|停用廣告\s*ID\s*收集|Werbe-ID deaktiviert|Werbe-ID-Erfassung deaktiviert|no se recopila ningún ID|reklam kimliği toplanmaz|рекламный идентификатор не собирается|reklam kimliği toplama kapalı|تعطيل جمع معرف الإعلان/iu;
+
+  for (const localeId of requestedLocaleIds) {
+    const home = catalogs.get(`${localeId}/home`);
+    const privacy = catalogs.get(`${localeId}/privacy`);
+
+    assert.doesNotMatch(
+      home["home.p.057"],
+      globalDisableClaim,
+      `${localeId}/home:home.p.057 must not claim advertising ID collection is globally disabled`,
+    );
+    assert.match(
+      privacy["privacy.td.127"],
+      /\bFacebook SDK\b/u,
+      `${localeId}/privacy:privacy.td.127 should scope AdvertiserIDCollectionEnabled to Facebook SDK`,
+    );
+    assert.match(
+      privacy["privacy.td.127"],
+      /\bAD_ID\b/u,
+      `${localeId}/privacy:privacy.td.127 should disclose AD_ID processing`,
+    );
+    assert.match(
+      privacy["privacy.p.131"],
+      /\bFacebook SDK\b.*\bAdvertiserIDCollectionEnabled\b/su,
+      `${localeId}/privacy:privacy.p.131 should scope AdvertiserIDCollectionEnabled to Facebook SDK`,
+    );
+    assert.match(
+      privacy["privacy.p.131"],
+      /\bAD_ID\b/u,
+      `${localeId}/privacy:privacy.p.131 should disclose AD_ID processing`,
+    );
   }
 });

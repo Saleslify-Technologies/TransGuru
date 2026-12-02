@@ -78,9 +78,9 @@
 }
 .marketing-page .hero h1,
 .marketing-page:lang(en) .hero h1 {
-  font-size: clamp(66px, 7vw, 96px);
-  line-height: 1.06;
-  letter-spacing: -4px;
+  font-size: clamp(36px, 4.2vw, 58px);
+  line-height: 1.12;
+  letter-spacing: -1.8px;
   font-weight: 800;
 }
 .marketing-page .hero h1 .hero-line {
@@ -92,11 +92,11 @@
   text-decoration: underline;
   text-decoration-color: #e4bb76;
   text-decoration-thickness: 4px;
-  text-underline-offset: 13px;
+  text-underline-offset: 10px;
 }
 .marketing-page:lang(zh-CN) .hero h1 {
-  letter-spacing: -3px;
-  font-size: clamp(58px, 6.5vw, 88px);
+  letter-spacing: -1.5px;
+  font-size: clamp(34px, 4vw, 54px);
 }
 .marketing-page .hero-description,
 .marketing-page:lang(en) .hero-description {
@@ -586,7 +586,7 @@ html[data-motion="paused"] .scene-float {
   }
   .marketing-page .hero h1,
   .marketing-page:lang(en) .hero h1 {
-    font-size: 84px;
+    font-size: clamp(34px, 4.2vw, 52px);
   }
   .journey-layout {
     grid-template-columns: 260px minmax(0, 1fr);
@@ -712,17 +712,17 @@ html[data-motion="paused"] .scene-float {
   }
   .marketing-page .hero h1,
   .marketing-page:lang(en) .hero h1 {
-    font-size: clamp(49px, 11.9vw, 64px);
-    letter-spacing: -2px;
-    line-height: 1.08;
+    font-size: clamp(27px, 6.9vw, 40px);
+    letter-spacing: -1.1px;
+    line-height: 1.18;
   }
   .marketing-page:lang(zh-CN) .hero h1 {
-    font-size: clamp(42px, 10.8vw, 58px);
-    letter-spacing: -2px;
+    font-size: clamp(27px, 6.8vw, 38px);
+    letter-spacing: -1px;
   }
   .marketing-page .hero h1 .hero-line-accent {
     text-decoration-thickness: 3px;
-    text-underline-offset: 9px;
+    text-underline-offset: 7px;
   }
   .marketing-page .hero-description,
   .marketing-page:lang(en) .hero-description {
@@ -985,11 +985,11 @@ html[data-motion="paused"] .scene-float {
   }
   .marketing-page .hero h1,
   .marketing-page:lang(en) .hero h1 {
-    font-size: 43px;
-    letter-spacing: -2px;
+    font-size: 25px;
+    letter-spacing: -0.9px;
   }
   .marketing-page:lang(zh-CN) .hero h1 {
-    font-size: 40px;
+    font-size: 25px;
   }
   .marketing-page .hero-description,
   .marketing-page:lang(en) .hero-description {
