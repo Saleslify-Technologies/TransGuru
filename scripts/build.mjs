@@ -294,6 +294,7 @@ function extraFontPreload(locale) {
   const fonts = {
     ar: "noto-sans-arabic-arabic-wght.woff2",
     hi: "noto-sans-devanagari-devanagari-wght.woff2",
+    tr: "plus-jakarta-sans-latin-ext-wght.woff2",
   };
   return fonts[locale.id]
     ? `<link rel="preload" href="assets/fonts/${fonts[locale.id]}" as="font" type="font/woff2" crossorigin>`
