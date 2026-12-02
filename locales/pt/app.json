@@ -2,146 +2,207 @@
   "routes": {
     "i2a": {
       "title": [
-        "Mude do iPhone.",
+        "Saia do iPhone.",
         "Continue no Android."
       ],
-      "description": "Abra o TransGuru no Android e conecte o iPhone com um cabo de dados. Siga o guia para fazer backup e converter seus dados. Depois, restaure suas conversas no WhatsApp.",
+      "description": "Abra o TransGuru no Android 8.0+ e conecte o iPhone com um cabo de dados USB-C para Lightning ou USB-C. Faça backup e converta localmente, retome sem reconectar o iPhone se pausar e siga o guia flutuante (PiP) para restaurar.",
       "method": "Cabo de dados USB",
       "icon": "usb",
       "overview": [
         [
           "Conecte os dois celulares",
-          "Conecte o cabo e, no iPhone, confirme que você confia no dispositivo Android."
+          "Conecte um cabo USB de dados e toque em Confiar no iPhone desbloqueado."
         ],
         [
-          "Faça e converta o backup",
-          "Verifique as configurações de backup e selecione a conta que será transferida."
+          "Backup e conversão locais",
+          "Escolha WhatsApp ou WA Business, converta no aparelho e retome sem o iPhone se precisar."
         ],
         [
-          "Restaure no celular novo",
-          "Siga o guia para instalar o WhatsApp e restaurar o backup."
+          "Restaure com guia PiP",
+          "Reinstale pelo Google Play e siga o guia flutuante Picture-in-Picture."
         ]
       ],
       "requirements": [
-        "Um celular Android compatível com USB OTG",
-        "Um cabo compatível com transferência de dados",
-        "Um iPhone desbloqueado e bateria suficiente nos dois celulares"
+        "Um celular Android 8.0+ compatível com USB OTG",
+        "Cabo de dados USB-C para Lightning ou USB-C (ou adaptador OTG)",
+        "iPhone desbloqueado e bateria e armazenamento suficientes nos dois aparelhos"
       ],
-      "caution": "Antes da restauração, faça backup das conversas que você precisa manter no celular de destino. A migração não combina conversas.",
+      "caution": "Reinstalar e restaurar substitui as conversas no Android de destino em vez de mesclar. Faça backup das conversas antes.",
       "steps": [
         [
           "Conectar",
-          "Conecte o cabo e, no iPhone, confirme que você confia no dispositivo Android"
+          "Conecte o cabo USB de dados e toque em Confiar no iPhone"
         ],
         [
-          "Verificar o backup",
-          "Siga o guia para verificar o backup criptografado e os ajustes do Buscar"
+          "Verificar backup",
+          "Confira o backup criptografado e ajustes do Buscar conforme o guia"
         ],
         [
-          "Fazer backup",
-          "Faça backup e leia os dados das suas conversas"
+          "Backup local",
+          "Crie um backup local do iPhone no Android com opção de economia OLED"
         ],
         [
-          "Preparar a restauração",
-          "Selecione uma conta, visualize os dados e confirme a substituição"
+          "Pré-visualizar e confirmar",
+          "Selecione WhatsApp ou WA Business, confira as conversas e confirme a substituição"
         ],
         [
           "Desinstalar",
-          "Siga o guia para desinstalar o WhatsApp do celular de destino"
+          "Siga o guia para desinstalar o app de destino antes de restaurar"
         ],
         [
-          "Converter",
-          "Crie um backup que o Android possa restaurar"
+          "Converter e liberar pasta",
+          "Converta localmente e autorize Android/media no seletor do sistema (Android 11+)"
         ],
         [
           "Reinstalar",
-          "Reinstale o WhatsApp usando uma fonte oficial"
+          "Reinstale WhatsApp ou WA Business do Google Play usando o guia PiP"
         ],
         [
-          "Restaurar",
-          "Siga o guia de restauração do WhatsApp e verifique seus dados"
+          "Restaurar e conferir",
+          "Siga o guia flutuante PiP e verifique conversas, mídias e chamadas"
         ]
       ],
       "checklist": [
-        "Android 8.0 ou posterior com suporte a USB OTG",
-        "Um cabo de dados compatível com os dois celulares",
-        "Um backup separado das conversas que você quer manter no celular de destino",
-        "Bateria e espaço livre suficientes nos dois celulares"
+        "Android 8.0 ou superior com suporte a USB OTG",
+        "Cabo de dados USB-C para Lightning ou USB-C (ou adaptador OTG)",
+        "Backup separado das conversas que deseja manter no Android de destino",
+        "iPhone desbloqueado, bateria suficiente e espaço livre nos dois celulares"
       ]
     },
     "a2i": {
       "title": [
-        "Mude do Android.",
+        "Saia do Android.",
         "Continue no iPhone."
       ],
-      "description": "Crie um backup criptografado no Android e insira a chave quando solicitado. O TransGuru converte os dados e os transfere para o iPhone por um cabo de dados.",
+      "description": "Crie um backup criptografado no Android e desbloqueie usando leitura OCR offline da captura, colando ou digitando a chave de 64 dígitos. O TransGuru converte localmente e transfere ao iPhone por cabo USB.",
       "method": "Cabo de dados USB",
       "icon": "usb",
       "overview": [
         [
-          "Prepare o backup do Android",
-          "Siga o guia para criar um backup e salvar a chave de criptografia."
+          "Prepare e escaneie a chave",
+          "Crie o backup criptografado e leia a captura da chave de 64 dígitos offline no celular."
         ],
         [
           "Descriptografe e converta",
-          "Processe o backup no celular Android e prepare-o para o iPhone."
+          "Descriptografe e gere o pacote de restauração do iPhone diretamente no Android."
         ],
         [
-          "Conecte e transfira",
-          "Verifique o iPhone, transfira os dados e confira suas conversas."
+          "Conecte e transfira via USB",
+          "Verifique o iPhone via USB, transfira conversas e mídias e confira após reiniciar."
         ]
       ],
       "requirements": [
-        "O celular Android de origem e o iPhone de destino",
-        "A chave de criptografia correta de 64 caracteres do backup atual",
-        "Um celular Android com suporte a USB OTG e um cabo de dados compatível"
+        "Android 8.0+ de origem com USB OTG e iPhone de destino",
+        "Sua chave de 64 dígitos (OCR offline da captura, colar ou digitação manual)",
+        "Cabo USB de dados compatível, bateria e espaço livre suficientes"
       ],
-      "caution": "Este caminho substitui os dados do WhatsApp no iPhone. Não é possível combinar o backup com conversas existentes. Primeiro, salve uma cópia separada dos dados importantes.",
+      "caution": "Esta rota substitui os dados do WhatsApp no iPhone de destino e não mescla conversas antigas. Salve uma cópia separada antes.",
       "steps": [
         [
-          "Fazer backup no Android",
-          "Crie um backup criptografado e selecione uma conta"
+          "Backup no Android",
+          "Crie um backup criptografado do WhatsApp ou WA Business e escolha a conta"
         ],
         [
-          "Inserir a chave",
-          "Insira e verifique a chave de criptografia do backup"
+          "Ler ou digitar chave",
+          "Leia a captura salva com OCR offline no aparelho, cole ou digite os 64 dígitos"
         ],
         [
           "Descriptografar e converter",
-          "Processe e prepare os dados no Android"
+          "Descriptografe e prepare o pacote de restauração localmente no Android"
         ],
         [
-          "Preparar a transferência",
-          "Siga o guia para iniciar sessão e verificar os ajustes no iPhone"
+          "Preparar o iPhone",
+          "Entre na conta e desative o Buscar no iPhone seguindo o guia"
         ],
         [
           "Conectar",
-          "Conecte os dois celulares com um cabo de dados"
+          "Conecte os dois celulares com um cabo USB de dados compatível"
         ],
         [
-          "Fazer as verificações finais",
-          "Verifique se o iPhone está pronto"
+          "Verificações finais",
+          "Confirme conexão, espaço livre e prontidão do iPhone antes da gravação"
         ],
         [
-          "Transferir",
-          "Mantenha os celulares conectados e verifique as conversas e mídias"
+          "Transferir e conferir",
+          "Mantenha o cabo conectado até o iPhone reiniciar e verifique suas conversas"
         ]
       ],
       "checklist": [
-        "Android 8.0 ou posterior com suporte a USB OTG",
-        "A chave de criptografia correta de 64 caracteres do backup atual",
-        "Uma cópia separada dos dados importantes do WhatsApp no iPhone, sabendo que a restauração os substituirá",
-        "Um cabo de dados, bateria suficiente e espaço livre suficiente"
+        "Android 8.0 ou superior com suporte a USB OTG",
+        "Chave de criptografia de 64 dígitos (captura para OCR offline ou entrada manual)",
+        "Backup separado das conversas no iPhone (a restauração substitui os dados)",
+        "Cabo de dados compatível, bateria suficiente e espaço livre"
+      ]
+    },
+    "a2a": {
+      "title": [
+        "De Android para Android.",
+        "Sem fio via QR code."
+      ],
+      "description": "Instale o TransGuru nos dois celulares Android e escaneie o QR code para transferir por Wi-Fi local ou hotspot direto, sem cabo. A transferência criptografada é retomada automaticamente se cair.",
+      "method": "QR sem fio · Wi-Fi local / hotspot",
+      "icon": "wifi-high",
+      "overview": [
+        [
+          "Escolha celular novo e antigo",
+          "Instale o TransGuru nos dois Android, selecione os papéis e confira o backup local."
+        ],
+        [
+          "Escaneie o QR para conectar",
+          "Exiba o QR no celular novo e escaneie no antigo por hotspot local ou mesmo Wi-Fi."
+        ],
+        [
+          "Transfira com retomada",
+          "Envie conversas e mídias com retomada automática se interrompido, depois restaure no WhatsApp."
+        ]
+      ],
+      "requirements": [
+        "TransGuru instalado nos dois celulares Android 8.0+",
+        "Câmera (leitura de QR) e Dispositivos próximos / Localização (Android ≤ 12) ou mesmo Wi-Fi",
+        "Sua senha ou chave de 64 dígitos se o backup criptografado de ponta a ponta estiver ativo"
+      ],
+      "caution": "Mantenha o celular antigo intacto e guarde a chave ou senha. Se a conexão cair, o que já chegou fica salvo para retomar ao escanear de novo.",
+      "steps": [
+        [
+          "Papéis e backup",
+          "Selecione Celular novo e Celular antigo em cada Android e localize o backup"
+        ],
+        [
+          "Conceder permissões locais",
+          "Permita acesso à pasta, Câmera para QR e Dispositivos próximos / Wi-Fi"
+        ],
+        [
+          "Reinstalar no celular novo",
+          "Desinstale e reinstale o WhatsApp ou WA Business pelo Google Play sem abrir ainda"
+        ],
+        [
+          "Escanear QR",
+          "Aponte o celular antigo para o QR do novo via hotspot direto ou mesmo Wi-Fi"
+        ],
+        [
+          "Transferir e retomar",
+          "Envie conversas e mídias criptografadas localmente; escaneie de novo para retomar"
+        ],
+        [
+          "Restaurar e conferir",
+          "Abra o WhatsApp no novo celular, insira a chave se houver e restaure os chats"
+        ]
+      ],
+      "checklist": [
+        "Android 8.0 ou superior com TransGuru instalado nos dois aparelhos",
+        "Wi-Fi ativado para hotspot direto ou mesma rede Wi-Fi (sem cabo)",
+        "Backup local pronto no celular antigo e chave de 64 dígitos ou senha",
+        "Bateria suficiente e espaço livre nos dois aparelhos Android"
       ]
     }
   },
   "ui": {
     "expandSteps": "Ver todas as {count} etapas",
-    "collapseSteps": "Ocultar o guia completo",
+    "collapseSteps": "Ocultar guia completo",
     "stageCount": "{count} etapas guiadas",
-    "progress": "{count} de 4 prontos",
-    "complete": "4 de 4 prontos. Você poderá começar após o lançamento público.",
-    "openMenu": "Abrir o menu de navegação",
-    "closeMenu": "Fechar o menu de navegação"
+    "progress": "{count} de 4 prontas",
+    "complete": "4 de 4 prontas. Baixe o TransGuru no Google Play para começar.",
+    "openMenu": "Abrir menu de navegação",
+    "closeMenu": "Fechar menu de navegação"
   }
 }

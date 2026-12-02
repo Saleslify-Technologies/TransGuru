@@ -2,145 +2,206 @@
   "routes": {
     "i2a": {
       "title": [
-        "Stap over van iPhone.",
-        "Ga verder op Android."
+        "Van iPhone overstappen.",
+        "Verder op Android."
       ],
-      "description": "Open TransGuru op Android en sluit de iPhone aan met een datakabel. Volg de handleiding om je gegevens te back-uppen en te converteren. Herstel daarna je chats in WhatsApp.",
+      "description": "Open TransGuru op Android 8.0+ en sluit je iPhone aan met een USB-C-naar-Lightning- of USB-C-datakabel. Maak lokaal een back-up en converteer, hervat onderbroken overdrachten zonder iPhone opnieuw aan te sluiten en volg de Picture-in-Picture-gids.",
       "method": "USB-datakabel",
       "icon": "usb",
       "overview": [
         [
-          "Verbind beide telefoons",
-          "Sluit de kabel aan en vertrouw het Android-apparaat op je iPhone."
+          "Sluit beide telefoons aan",
+          "Sluit een geschikte USB-datakabel aan en tik op Vertrouw op je ontgrendelde iPhone."
         ],
         [
-          "Back-up maken en converteren",
-          "Controleer de back-upinstellingen en selecteer het account dat je wilt overzetten."
+          "Lokaal back-uppen & converteren",
+          "Kies WhatsApp of WA Business, converteer lokaal en hervat later zonodig zonder iPhone."
         ],
         [
-          "Herstellen op de nieuwe telefoon",
-          "Volg de handleiding om WhatsApp te installeren en de back-up te herstellen."
+          "Herstel met PiP-gids",
+          "Installeer opnieuw via Google Play en volg de zwevende Picture-in-Picture-gids."
         ]
       ],
       "requirements": [
-        "Een Android-telefoon die USB OTG ondersteunt",
-        "Een kabel die gegevensoverdracht ondersteunt",
-        "Een ontgrendelde iPhone en voldoende batterijlading op beide telefoons"
+        "Een Android 8.0+-telefoon met USB OTG-ondersteuning",
+        "Een USB-C-naar-Lightning- of USB-C-datakabel (of OTG-adapter)",
+        "Een ontgrendelde iPhone en genoeg batterij en opslag op beide telefoons"
       ],
-      "caution": "Maak vóór het herstel een back-up van alle chats die je op de doeltelefoon wilt behouden. De migratie voegt chats niet samen.",
+      "caution": "Opnieuw installeren en herstellen vervangt chats op de doel-Android in plaats van samenvoegen. Maak eerst een back-up van te bewaren chats.",
       "steps": [
         [
-          "Verbinden",
-          "Sluit de kabel aan en vertrouw het Android-apparaat op je iPhone"
+          "Aansluiten",
+          "Sluit de USB-datakabel aan en tik op Vertrouw op je iPhone"
         ],
         [
-          "Back-up controleren",
-          "Volg de handleiding om de versleutelde back-up en de Zoek mijn-instellingen te controleren"
+          "Back-upinstellingen controleren",
+          "Controleer versleutelde back-up en Zoek mijn volgens de gids"
         ],
         [
-          "Back-up maken",
-          "Maak een back-up en lees je chatgegevens"
+          "Lokale back-up",
+          "Maak lokaal een iPhone-back-up op Android met optionele OLED-besparing"
         ],
         [
-          "Herstel voorbereiden",
-          "Selecteer een account, bekijk de gegevens en bevestig de vervanging"
+          "Voorbeeld & bevestigen",
+          "Kies WhatsApp of WA Business, bekijk chats en bevestig vervanging"
         ],
         [
           "Verwijderen",
-          "Volg de handleiding om WhatsApp van de doeltelefoon te verwijderen"
+          "Verwijder de doel-app volgens de gids vóór herstel"
         ],
         [
-          "Converteren",
-          "Maak een back-up die Android kan herstellen"
+          "Converteren & map kiezen",
+          "Converteer lokaal en kies Android/media via de systeemmappenkiezer (Android 11+)"
         ],
         [
           "Opnieuw installeren",
-          "Installeer WhatsApp opnieuw vanuit een officiële bron"
+          "Installeer WhatsApp of WA Business opnieuw via Google Play met de PiP-gids"
         ],
         [
-          "Herstellen",
-          "Volg de WhatsApp-herstelhandleiding en controleer je gegevens"
+          "Herstellen & controleren",
+          "Volg de zwevende PiP-gids en controleer chats, media en oproepen"
         ]
       ],
       "checklist": [
-        "Android 8.0 of nieuwer met ondersteuning voor USB OTG",
-        "Een datakabel die op beide telefoons past",
-        "Een afzonderlijke back-up van alle chats die je op de doeltelefoon wilt behouden",
-        "Voldoende batterijlading en vrije opslagruimte op beide telefoons"
+        "Android 8.0 of nieuwer met USB OTG-ondersteuning",
+        "USB-C-naar-Lightning- of USB-C-datakabel (of OTG-adapter)",
+        "Aparte back-up van chats die je op de doel-Android wilt bewaren",
+        "Ontgrendelde iPhone, voldoende batterij en vrije opslag op beide telefoons"
       ]
     },
     "a2i": {
       "title": [
-        "Stap over van Android.",
-        "Ga verder op iPhone."
+        "Van Android overstappen.",
+        "Verder op iPhone."
       ],
-      "description": "Maak een versleutelde back-up op Android en voer de sleutel in wanneer daarom wordt gevraagd. TransGuru converteert de gegevens en zet ze via een datakabel over naar de iPhone.",
+      "description": "Maak op Android een versleutelde back-up en ontgrendel deze met offline OCR-scan van je screenshot, plakken of handmatige invoer van de 64-cijferige sleutel. TransGuru converteert lokaal en zet per USB-kabel over naar iPhone.",
       "method": "USB-datakabel",
       "icon": "usb",
       "overview": [
         [
-          "Bereid de Android-back-up voor",
-          "Volg de handleiding om een back-up te maken en de versleutelingssleutel op te slaan."
+          "Bereid voor & scan 64-cijfersleutel",
+          "Maak een versleutelde Android-back-up en scan het sleutelscreenshot offline (of typ in)."
         ],
         [
-          "Ontsleutelen en converteren",
-          "Verwerk de back-up op de Android-telefoon en bereid deze voor op de iPhone."
+          "Lokaal ontsleutelen & converteren",
+          "Ontsleutel en maak het iPhone-herstelpakket direct op je Android-telefoon."
         ],
         [
-          "Verbinden en overzetten",
-          "Controleer de iPhone, zet de gegevens over en controleer daarna je chats."
+          "Aansluiten & via USB overzetten",
+          "Controleer de iPhone via USB, zet chats en media over en controleer na herstart."
         ]
       ],
       "requirements": [
-        "De Android-brontelefoon en de doel-iPhone",
-        "De juiste versleutelingssleutel van 64 tekens voor de huidige back-up",
-        "Een Android-telefoon met ondersteuning voor USB OTG en een geschikte datakabel"
+        "Bron-Android 8.0+ met USB OTG en doel-iPhone",
+        "Je 64-cijferige sleutel (offline screenshot-OCR, plakken of handmatige invoer)",
+        "Compatibele USB-datakabel, voldoende batterij en vrije opslag"
       ],
-      "caution": "Deze route vervangt de WhatsApp-gegevens op de iPhone. De back-up kan niet met bestaande chats worden samengevoegd. Bewaar belangrijke gegevens eerst afzonderlijk.",
+      "caution": "Deze route vervangt WhatsApp-gegevens op de doel-iPhone en voegt geen chats samen. Maak vooraf een aparte iPhone-back-up.",
       "steps": [
         [
-          "Back-up maken op Android",
-          "Maak een versleutelde back-up en selecteer een account"
+          "Back-up op Android",
+          "Maak een versleutelde WhatsApp- of WA Business-back-up en kies je account"
         ],
         [
-          "Sleutel invoeren",
-          "Voer de versleutelingssleutel van de back-up in en controleer deze"
+          "Sleutel scannen of invoeren",
+          "Scan je screenshot offline met lokale OCR, plak of typ de 64 cijfers"
         ],
         [
-          "Ontsleutelen en converteren",
-          "Verwerk en bereid de gegevens voor op Android"
+          "Ontsleutelen & converteren",
+          "Ontsleutel en bereid het iPhone-pakket lokaal voor op Android"
         ],
         [
-          "Overdracht voorbereiden",
-          "Volg de handleiding om in te loggen en de instellingen op de iPhone te controleren"
+          "iPhone voorbereiden",
+          "Log in en schakel Zoek mijn uit op de iPhone volgens de gids"
         ],
         [
-          "Verbinden",
-          "Verbind beide telefoons met een datakabel"
+          "Aansluiten",
+          "Verbind beide telefoons met een geschikte USB-datakabel"
         ],
         [
-          "Laatste controles uitvoeren",
-          "Controleer of de iPhone klaar is"
+          "Laatste controles",
+          "Controleer verbinding, opslag en gereedheid van de iPhone vóór schrijven"
         ],
         [
-          "Overzetten",
-          "Houd de telefoons verbonden en controleer daarna de chats en media"
+          "Overzetten & controleren",
+          "Houd USB aangesloten tot iPhone herstart en controleer je chats"
         ]
       ],
       "checklist": [
-        "Android 8.0 of nieuwer met ondersteuning voor USB OTG",
-        "De juiste versleutelingssleutel van 64 tekens voor de huidige back-up",
-        "Een afzonderlijke kopie van belangrijke WhatsApp-gegevens op de iPhone, met dien verstande dat het herstel deze vervangt",
-        "Een datakabel, voldoende batterijlading en voldoende vrije opslagruimte"
+        "Android 8.0 of nieuwer met USB OTG-ondersteuning",
+        "Je 64-cijferige sleutel (screenshot voor offline OCR-scan of handmatige invoer)",
+        "Aparte back-up van iPhone-chats (herstel vervangt doelgegevens)",
+        "Compatibele datakabel, voldoende batterij en genoeg vrije opslag"
+      ]
+    },
+    "a2a": {
+      "title": [
+        "Van Android naar Android.",
+        "Draadloos per QR-code."
+      ],
+      "description": "Installeer TransGuru op beide Android-telefoons en scan de QR-code via lokaal wifi of directe hotspot – geen kabel nodig. Versleutelde overdracht hervat automatisch bij onderbreking.",
+      "method": "Draadloze QR · Lokaal wifi / hotspot",
+      "icon": "wifi-high",
+      "overview": [
+        [
+          "Kies nieuwe & oude telefoon",
+          "Installeer TransGuru op beide Androids, kies rollen en controleer de lokale back-up."
+        ],
+        [
+          "Scan QR om te verbinden",
+          "Toon de QR op de nieuwe telefoon en scan met de oude via hotspot of zelfde wifi."
+        ],
+        [
+          "Zet over met auto-hervatting",
+          "Stuur chats en media lokaal met automatische hervatting, herstel daarna in WhatsApp."
+        ]
+      ],
+      "requirements": [
+        "TransGuru geïnstalleerd op beide Android 8.0+-telefoons",
+        "Camera (QR-scan) en Apparaten in de buurt / Locatie (Android ≤ 12) of zelfde wifi",
+        "Je wachtwoord of 64-cijferige sleutel bij end-to-end versleutelde back-up"
+      ],
+      "caution": "Laat de oude telefoon intact en bewaar sleutel of wachtwoord. Bij wegvallen blijven ontvangen bestanden bewaard om na opnieuw scannen te hervatten.",
+      "steps": [
+        [
+          "Rollen & back-up kiezen",
+          "Kies Nieuwe telefoon en Oude telefoon en zoek de lokale back-up"
+        ],
+        [
+          "Lokale rechten verlenen",
+          "Sta maptoegang, Camera voor QR-scan en Apparaten in de buurt / wifi toe"
+        ],
+        [
+          "Opnieuw installeren op nieuw",
+          "Verwijder en herinstalleer WhatsApp of WA Business via Google Play zonder te openen"
+        ],
+        [
+          "QR scannen",
+          "Scan de QR-code van de nieuwe telefoon via lokale hotspot of zelfde wifi"
+        ],
+        [
+          "Overzetten & hervatten",
+          "Verzend versleutelde chats en media lokaal; scan opnieuw om te hervatten bij onderbreking"
+        ],
+        [
+          "Herstellen & controleren",
+          "Open WhatsApp op de nieuwe telefoon, voer zonodig je sleutel in en controleer"
+        ]
+      ],
+      "checklist": [
+        "Android 8.0+ met TransGuru geïnstalleerd op beide telefoons",
+        "Wifi ingeschakeld voor directe hotspot of zelfde wifinetwerk (geen kabel)",
+        "Lokale back-up gereed op de oude telefoon plus 64-cijferige sleutel of wachtwoord",
+        "Voldoende batterij en vrije opslag op beide Android-telefoons"
       ]
     }
   },
   "ui": {
     "expandSteps": "Alle {count} stappen bekijken",
-    "collapseSteps": "Volledige handleiding verbergen",
+    "collapseSteps": "Volledige gids verbergen",
     "stageCount": "{count} begeleide stappen",
-    "progress": "{count} van 4 gereed",
-    "complete": "4 van 4 gereed. Je kunt na de openbare release beginnen.",
+    "progress": "{count} van 4 klaar",
+    "complete": "4 van 4 klaar. Download TransGuru op Google Play om te beginnen.",
     "openMenu": "Navigatiemenu openen",
     "closeMenu": "Navigatiemenu sluiten"
   }

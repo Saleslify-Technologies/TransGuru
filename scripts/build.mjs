@@ -136,6 +136,113 @@ function safeJson(value) {
     .replaceAll("\u2029", "\\u2029");
 }
 
+const googlePlayUrl =
+  "https://play.google.com/store/apps/details?id=com.transguru.phonetransfer";
+const githubReleasesUrl =
+  "https://github.com/Saleslify-Technologies/TransGuru/releases";
+const githubRepoUrl = "https://github.com/Saleslify-Technologies/TransGuru";
+const siteRootUrl = "https://saleslify-technologies.github.io/TransGuru/";
+
+const faqKeyPairs = [
+  ["home.summary.048", "home.p.049"],
+  ["home.summary.050", "home.p.051"],
+  ["home.summary.052", "home.p.053"],
+  ["home.summary.054", "home.p.055"],
+  ["home.summary.056", "home.p.057"],
+  ["home.summary.058", "home.p.059"],
+  ["home.summary.060", "home.p.061"],
+  ["home.summary.121", "home.p.122"],
+];
+
+function stripHtml(value) {
+  return String(value ?? "")
+    .replace(/<br\s*\/?>/giu, " ")
+    .replace(/<[^>]+>/gu, " ")
+    .replaceAll("&amp;", "&")
+    .replaceAll("&lt;", "<")
+    .replaceAll("&gt;", ">")
+    .replaceAll("&quot;", '"')
+    .replaceAll("&#39;", "'")
+    .replaceAll("&nbsp;", " ")
+    .replace(/\s+/gu, " ")
+    .trim();
+}
+
+function buildStructuredData(pageName, dictionary, canonicalUrl) {
+  if (pageName !== "home") return "";
+  const description = stripHtml(dictionary["home.meta-attribute.073"]);
+  const blocks = [
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      name: "TransGuru: Chat Transfer",
+      alternateName: "TransGuru",
+      applicationCategory: "UtilitiesApplication",
+      operatingSystem: "Android 8.0+",
+      softwareVersion: "1.0.1",
+      url: canonicalUrl,
+      downloadUrl: googlePlayUrl,
+      installUrl: googlePlayUrl,
+      image: `${siteRootUrl}assets/icon.png`,
+      screenshot: `${siteRootUrl}assets/social-v2.jpg`,
+      ...(description ? { description } : {}),
+      inLanguage: ["en", "zh-Hans"],
+      offers: [
+        {
+          "@type": "Offer",
+          name: "Free Download",
+          price: "0",
+          priceCurrency: "USD",
+          url: googlePlayUrl,
+        },
+        {
+          "@type": "Offer",
+          name: "TransGuru Pro",
+          category: "In-app subscription",
+          description:
+            "Auto-renewing monthly or yearly Google Play subscription unlocking full WhatsApp and WhatsApp Business transfers across iPhone <-> Android (USB cable) and Android -> Android (wireless QR/hotspot).",
+          url: googlePlayUrl,
+        },
+      ],
+      publisher: {
+        "@type": "Organization",
+        name: "Saleslify Technologies",
+        url: siteRootUrl,
+        email: "devs.pesafy@gmail.com",
+        sameAs: [googlePlayUrl, githubRepoUrl],
+      },
+      sameAs: [googlePlayUrl, githubReleasesUrl],
+    },
+  ];
+
+  const mainEntity = faqKeyPairs
+    .filter(([qKey, aKey]) => dictionary[qKey] && dictionary[aKey])
+    .map(([qKey, aKey]) => ({
+      "@type": "Question",
+      name: stripHtml(dictionary[qKey]),
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: stripHtml(dictionary[aKey]),
+      },
+    }));
+
+  if (mainEntity.length > 0) {
+    blocks.push({
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      url: canonicalUrl,
+      mainEntity,
+    });
+  }
+
+  return blocks
+    .map(
+      (block) =>
+        `<script type="application/ld+json">${safeJson(block)}</script>`,
+    )
+    .join("\n    ");
+}
+
 export function renderTemplate(template, values, label = "template") {
   const tokenPattern = /{{([^{}]+)}}/g;
   const missing = new Set();
@@ -339,6 +446,11 @@ export async function buildSite({
         languagePicker: languagePicker(locale, page.file),
         localeFontPreload: extraFontPreload(locale),
         seoLinks: seoLinks(locale, page.file),
+        structuredData: buildStructuredData(
+          page.name,
+          localeData[locale.id].dictionaries[page.name],
+          canonicalUrl,
+        ),
         ogLocale: locale.ogLocale,
         appConfig: safeJson(localeData[locale.id].appConfig),
       };

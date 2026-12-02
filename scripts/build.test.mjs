@@ -102,3 +102,90 @@ test("build fails on a missing locale entry before publishing", async (context) 
     /fr\/privacy locale keys differ.*page.link/,
   );
 });
+
+function extractJsonLdBlocks(html) {
+  const blocks = [];
+  const pattern =
+    /<script\s+type="application\/ld\+json">([\s\S]*?)<\/script>/giu;
+  for (const match of html.matchAll(pattern)) {
+    blocks.push(JSON.parse(match[1]));
+  }
+  return blocks;
+}
+
+test("production build emits valid SoftwareApplication & FAQPage JSON-LD, Google Play links, A2A route, matrix, and no All files access", async (context) => {
+  const output = await mkdtemp(path.join(os.tmpdir(), "transguru-prod-"));
+  context.after(() => rm(output, { recursive: true, force: true }));
+  await buildSite({ outputDirectory: output });
+
+  const playUrl =
+    "https://play.google.com/store/apps/details?id=com.transguru.phonetransfer";
+  const staleStoragePattern =
+    /\ball\s+files\s+access\b|MANAGE_EXTERNAL_STORAGE/iu;
+
+  for (const localePath of ["", "zh", "es", "ar"]) {
+    const html = await readFile(
+      path.join(output, localePath, "index.html"),
+      "utf8",
+    );
+    const jsonLd = extractJsonLdBlocks(html);
+    assert.equal(jsonLd.length, 2, `${localePath || "en"} should emit 2 JSON-LD blocks`);
+
+    const appLd = jsonLd.find((item) => item["@type"] === "SoftwareApplication");
+    assert.ok(appLd, `${localePath || "en"} missing SoftwareApplication JSON-LD`);
+    assert.equal(appLd.name, "TransGuru: Chat Transfer");
+    assert.equal(appLd.applicationCategory, "UtilitiesApplication");
+    assert.equal(appLd.operatingSystem, "Android 8.0+");
+    assert.equal(appLd.softwareVersion, "1.0.1");
+    assert.equal(appLd.downloadUrl, playUrl);
+    assert.deepEqual(appLd.inLanguage, ["en", "zh-Hans"]);
+    assert.equal(appLd.publisher?.["@type"], "Organization");
+    assert.equal(appLd.publisher?.name, "Saleslify Technologies");
+    assert.ok(Array.isArray(appLd.sameAs) && appLd.sameAs.includes(playUrl));
+    assert.ok(
+      Array.isArray(appLd.offers) &&
+        appLd.offers.some((offer) => offer.price === "0") &&
+        appLd.offers.some((offer) => offer.name === "TransGuru Pro"),
+    );
+
+    const faqLd = jsonLd.find((item) => item["@type"] === "FAQPage");
+    assert.ok(faqLd, `${localePath || "en"} missing FAQPage JSON-LD`);
+    assert.equal(faqLd.mainEntity.length, 8);
+    for (const q of faqLd.mainEntity) {
+      assert.equal(q["@type"], "Question");
+      assert.ok(q.name.length > 0);
+      assert.equal(q.acceptedAnswer?.["@type"], "Answer");
+      assert.ok(q.acceptedAnswer?.text.length > 0);
+      assert.doesNotMatch(q.name, /<[^>]+>/u);
+      assert.doesNotMatch(q.acceptedAnswer.text, /<[^>]+>/u);
+    }
+
+    assert.ok(html.includes(`href="${playUrl}"`), `${localePath || "en"} missing Google Play link`);
+    assert.ok(html.includes('data-route="a2a"'), `${localePath || "en"} missing A2A route tab`);
+    assert.ok(html.includes('<option value="a2a">'), `${localePath || "en"} missing A2A checklist option`);
+    assert.ok(html.includes('class="data-matrix"'), `${localePath || "en"} missing supported/excluded data matrix`);
+    assert.doesNotMatch(html, staleStoragePattern);
+    assert.doesNotMatch(
+      faqLd.mainEntity[4].acceptedAnswer.text,
+      /with advertising ID collection disabled|advertising IDs are not collected|广告\s*ID\s*收集已关闭|已停用廣告\s*ID\s*收集|تم تعطيل جمع معرف الإعلان|تم تعطيل معرف الإعلان/iu,
+    );
+  }
+
+  for (const legalFile of [
+    "privacy.html",
+    "terms.html",
+    path.join("zh", "privacy.html"),
+    path.join("es", "privacy.html"),
+  ]) {
+    const legalHtml = await readFile(path.join(output, legalFile), "utf8");
+    assert.ok(legalHtml.includes(`href="${playUrl}"`), `${legalFile} missing Google Play footer link`);
+    assert.doesNotMatch(legalHtml, staleStoragePattern);
+    if (legalFile.endsWith("privacy.html")) {
+      assert.ok(legalHtml.includes("AD_ID"), `${legalFile} missing AD_ID disclosure`);
+      assert.ok(
+        legalHtml.includes("AdvertiserIDCollectionEnabled"),
+        `${legalFile} missing scoped Facebook AdvertiserIDCollectionEnabled disclosure`,
+      );
+    }
+  }
+});
